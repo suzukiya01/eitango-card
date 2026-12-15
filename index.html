@@ -73,6 +73,7 @@ h1,h2{text-wrap:balance;word-break:auto-phrase}
 .mast{display:flex;align-items:flex-end;gap:8px}.mast>div{flex:1;padding-bottom:16px}.mast img{flex:none;width:158px;margin-right:10px}.hero .mast h1{font-size:25px;margin:0 0 4px}.mast p{font-size:14px}
 .full{min-height:calc(100vh - 65px);min-height:calc(100dvh - 65px - env(safe-area-inset-bottom))}#app:has(.full){padding-bottom:65px}.ghost{background:none!important;border:0;color:#fff;width:100%;font-size:15px;margin-top:8px}.ico{background:none!important;border:0;color:#fff;min-width:48px;padding:0;margin-right:-12px}.ico svg{width:24px;height:24px;display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
 #sh{position:fixed;inset:0;z-index:5;background:#0008;display:flex;align-items:flex-end;justify-content:center;animation:fade .2s}#sh>div{background:var(--bg);border-radius:20px 20px 0 0;width:100%;max-width:640px;max-height:88%;overflow:auto;padding:18px 16px calc(18px + env(safe-area-inset-bottom));animation:up .3s cubic-bezier(.05,.7,.1,1)}
+button.lv{display:flex;justify-content:space-between;align-items:center;padding:8px 18px}.lv span{font-size:15px;font-weight:500}.mem{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 12px;align-items:center}
 #toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 18px;font-weight:700;z-index:4;width:max-content;max-width:90%;animation:fade .2s}#toast:empty{display:none}
 @keyframes fade{from{opacity:0}}@keyframes ok{40%{transform:scale(1.04)}}@keyframes grow{from{width:var(--w)}}@keyframes pop{0%{transform:scale(0)}65%{transform:scale(1.2)}}@keyframes up{from{transform:translateY(100%)}}
 @keyframes shake{15%{transform:translateX(-8px)}35%{transform:translateX(7px)}55%{transform:translateX(-4px)}75%{transform:translateX(3px)}}
@@ -212,9 +213,11 @@ const day=()=>{const d=new Date();return Math.floor((d-d.getTimezoneOffset()*6e4
 const dstr=n=>{const d=new Date(n*864e5);return `${d.getUTCMonth()+1}/${d.getUTCDate()}`};
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const blank=()=>({v:1,cfg:{n:10,auto:true,r:1},c:{},log:{},tests:[],dg:0,done:{},start:null,use:[],rw:[],bs:0,bb:0,en:0,eb:0});
+// 段位：毎日の新しい単語の数と、慣れた頃の1日の目安（分）
+const LV={10:['初心者',15],20:['中級者',30],30:['上級者',45]};
 let mem=true,S=blank();
 // 旧版の初期値15語は、新しい初期値10語に合わせる
-const fit=()=>{S.use??=[];S.rw??=[];S.bs??=0;S.bb??=0;S.en??=0;S.eb??=0;if(!S.cfg.r){if(S.cfg.n===15)S.cfg.n=10;S.cfg.r=1}
+const fit=()=>{for(const c of Object.values(S.c))c.g??=c.due-c.last<=1?0:3;if(!LV[S.cfg.n])S.cfg.n=S.cfg.n>20?30:S.cfg.n>15?20:10;S.use??=[];S.rw??=[];S.bs??=0;S.bb??=0;S.en??=0;S.eb??=0;if(!S.cfg.r){if(S.cfg.n===15)S.cfg.n=10;S.cfg.r=1}
   if(!S.done){S.done={};const d=Object.keys(S.log).filter(k=>S.log[k].a).map(Number);S.start=d.length?Math.min(...d):null}};
 const valid=o=>o&&o.v===1&&o.cfg&&o.c&&o.log&&Array.isArray(o.tests);
 try{const o=JSON.parse(localStorage.getItem(KEY));if(valid(o))S=o;fit();localStorage.setItem(KEY+'-t','1')}catch(e){mem=false}
@@ -224,17 +227,19 @@ const logOf=d=>S.log[d]??={a:0,ok:0,ms:0,nw:0},today=()=>logOf(day());
 // 復習間隔：公開アルゴリズム FSRS-4.5 の標準値（目標保持率90%）
 const P=[.4872,1.4003,3.7145,13.8206,5.1618,1.2298,.8975,.031,1.6474,.1367,1.0461,2.1072,.0793,.3246,1.587,.2272,2.8755];
 const cl=(x,a,b)=>Math.min(b,Math.max(a,x));
-const newCard=g=>({s:P[g-1],d:cl(P[4]-(g-3)*P[5],1,10),l:1,last:day(),due:day()+1,lap:g===1?1:0,m:0});
+// g＝通った確認の数（0 翌日待ち、1 三日後待ち、2 一週間後待ち、3 長期）。間違えると翌日からやり直し
+const STEP=['短期記憶・翌日の確認','中期記憶・三日後の確認','長期記憶・一週間後の確認','長期記憶・忘れかけの確認'];
+const newCard=g=>({g:0,s:P[g-1],d:cl(P[4]-(g-3)*P[5],1,10),l:1,last:day(),due:day()+1,lap:g===1?1:0,m:0});
 const grade=(c,g,typed)=>{
   const t=Math.max(0,day()-c.last),R=Math.pow(1+19/81*t/c.s,-.5);
   if(g===1){c.s=Math.max(.1,Math.min(c.s,P[11]*Math.pow(c.d,-P[12])*(Math.pow(c.s+1,P[13])-1)*Math.exp(P[14]*(1-R))));c.lap++;c.l=Math.max(0,c.l-1);c.m=0}
   else{c.s*=1+Math.exp(P[8])*(11-c.d)*Math.pow(c.s,-P[9])*(Math.exp(P[10]*(1-R))-1)*(g===2?P[15]:1);if(g===3)c.l=Math.min(3,c.l+1);if(typed&&t>=21&&g===3)c.m=1}
   c.d=cl(P[7]*P[4]+(1-P[7])*(c.d-P[6]*(g-3)),1,10);
-  c.last=day();c.due=day()+(g===1?1:cl(Math.round(c.s),1,90));
+  c.last=day();c.g=g===1?0:Math.min(3,(c.g??3)+1);c.due=day()+[1,2,4,cl(Math.round(c.s),7,90)][c.g];
 };
 const dueList=()=>Object.keys(S.c).filter(w=>by[w]&&S.c[w].due<=day()).sort((a,b)=>S.c[a].due-S.c[b].due);
 const unseen=()=>W.filter(x=>!S.c[x.w]).map(x=>x.w);
-const newCount=()=>dueList().length>70||S.log[day()]?.skip?0:Math.max(0,Math.min(S.cfg.n-(S.log[day()]?.nw||0),unseen().length));
+const newCount=()=>dueList().length>S.cfg.n*10||S.log[day()]?.skip?0:Math.max(0,Math.min(S.cfg.n-(S.log[day()]?.nw||0),unseen().length));
 const weak=()=>Object.keys(S.c).filter(w=>by[w]&&S.c[w].lap>=2&&!S.c[w].m);
 const status=w=>{const c=S.c[w];return !c?'未学習':c.m?'習得':c.lap>=2?'苦手':'学習中'};
 // done：1 当日に終わった日、3 後日に終えた日（連続に数える）、2 やることがなかった日（数えず、途切れもしない）
@@ -278,19 +283,22 @@ const show=v=>{closeSheet();view=v;Q=null;app.className='';nav.hidden=false;nav.
 document.addEventListener('touchstart',()=>{},{passive:true});
 nav.onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.v)};
 
-const GUIDE=[['calm','1日10語。それだけだ','我が示す単語に答えよ。忘れかけた頃に、もう一度問うてやる'],['calm','日に一度、天啓を授ける','暮らしに役立つ言葉だ。覚えておいて損はない'],['keen','続けた者には、褒美がある','七日続けて一つ。百問を間違えずに倒せば十。せいぜい励め']];
+const GUIDE=[['calm','忘れる前に、また問う','翌日、三日後、一週間後。三度答えた言葉は、長く残る'],['calm','日に一度、天啓を授ける','暮らしに役立つ言葉だ。覚えておいて損はない'],['keen','続けた者には、褒美がある','七日続けて一つ。百問を間違えずに倒せば十。せいぜい励め']];
 function guide(i=0){
-  const g=GUIDE[i],end=()=>{S.ob=1;save();show('home')};app.className='ses';nav.style.display='none';
-  app.innerHTML=`<div class="hero ob"><div class="in">${talk(g[0],g[2])}<h1 style="text-align:center">${g[1]}</h1><div class="dots" aria-label="3枚中${i+1}枚目">${GUIDE.map((_,j)=>`<i class="${i===j?'on':''}"></i>`).join('')}</div><button class="go" id="gn">${i<2?'次へ':'始める'}</button>${i<2?'<button class="skip" id="sk">とばす</button>':''}</div></div>`;
-  $('#gn').onclick=()=>i<2?guide(i+1):end();if($('#sk'))$('#sk').onclick=end;
+  const end=()=>{S.ob=1;save();show('home')},dots=`<div class="dots" aria-label="4枚中${i+1}枚目">${[0,1,2,3].map(j=>`<i class="${i===j?'on':''}"></i>`).join('')}</div>`;app.className='ses';nav.style.display='none';
+  if(i>2){app.innerHTML=`<div class="hero ob"><div class="in">${talk('calm','己の力に合う段を選べ。あとで変えてもよい')}<h1 style="text-align:center">どの段で始める？</h1>${dots}<div class="gap">${Object.entries(LV).map(([n,[t,m]])=>`<button class="go lv" data-lv="${n}"><b>${t}モード</b><span>毎日${n}語・約${m}分</span></button>`).join('')}</div></div></div>`;
+    app.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{S.cfg.n=+b.dataset.lv;end()});return}
+  const g=GUIDE[i];
+  app.innerHTML=`<div class="hero ob"><div class="in">${talk(g[0],g[2])}<h1 style="text-align:center">${g[1]}</h1>${dots}<button class="go" id="gn">次へ</button><button class="skip" id="sk">とばす</button></div></div>`;
+  $('#gn').onclick=()=>guide(i+1);$('#sk').onclick=()=>guide(3);
 }
 function home(){
   if(!S.ob&&!window.VOCAB_SKIP)return guide();
   plan();
   const d=dueList(),n=newCount(),x=by[weak()[0]||d[0]||unseen()[0]||W[0].w],q=d.length+n,min=Math.max(1,Math.round((d.length*9+n*45)/60)),ms=missDays(),late=ms.length&&lateLeft()>0;
-  app.innerHTML=`<section class="hero full"><div class="in"><div class="row"><span>中学英単語カード</span><button class="ico" id="cb" aria-label="カレンダーを見る"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/></svg></button></div>
+  app.innerHTML=`<section class="hero full"><div class="in"><div class="row"><span>中学英単語カード・${LV[S.cfg.n][0]}</span><button class="ico" id="cb" aria-label="カレンダーを見る"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/></svg></button></div>
   <div class="orc"><small>今日の天啓</small><p>${oracle()}</p></div>
-  <div class="mast"><div><h1>${q?(S.start==null?`まず${q}語、約${min}分から`:`今日は${q}語、約${min}分`):'今日の分は終わり'}</h1><p>${q?(d.length?`復習${d.length}語、新しい単語${n}語`:`新しい単語${n}語`):late?'望むなら、残した分もできる':'また明日'}</p></div>${cat('calm')}</div>
+  <div class="mast"><div><h1>${q?(S.start==null?`まず${q}語、約${min}分から`:`今日は${q}語、約${min}分`):'今日の分は終わり'}</h1><p>${q?(d.length?`復習${d.length}語${n?`、新しい単語${n}語`:''}<br>${[0,1,2,3].map(g=>[['翌日','三日後','一週間後','長期'][g],d.filter(w=>S.c[w].g===g).length]).filter(a=>a[1]).map(a=>a.join('')).join('・')}`:`新しい単語${n}語`):late?'望むなら、残した分もできる':'また明日'}</p></div>${cat('calm')}</div>
   <div class="card" style="margin-top:0"><div class="en">${x.w}</div><div class="ja">${x.j}</div><button class="sheet" id="sheet">タップで赤シートを外す</button></div>
   ${q?`<button class="go" id="start">${S.log[day()]?.a?'続きをやる':'今日の分を始める'}</button>`:late?`<button class="go" id="lb">${dstr(ms[0])}に残した分をやる</button>`:''}
   ${S.start==null&&S.dg<W.length?'<button class="ghost" id="dg">知っている単語を先に外す（約7分）</button>':''}${mem?'':'<p>この画面では記録を保存できません。閉じると最初に戻ります。</p>'}</div></section>`;
@@ -334,7 +342,7 @@ const typeOf=l=>['A',canSay?'B':'A','C','D'][l];
 function begin(mode,late){
   let q=[];
   if(mode==='day'){
-    S.start??=day();if(dueList().length>70)today().skip=1;save();sync();
+    S.start??=day();if(dueList().length>S.cfg.n*10)today().skip=1;save();sync();
     q=dueList().map(w=>({w,k:typeOf(S.c[w].l),rev:1}));
     const n=unseen().slice(0,newCount());
     for(let i=0;i<n.length;i+=5){const g=n.slice(i,i+5);q.push(...g.map(w=>({w,k:'I'})),...shuf(g).map(w=>({w,k:'A'})),...shuf(g).map(w=>({w,k:'C',fin:1})))}
@@ -373,7 +381,7 @@ function step(){
     h=`<div class="q"><p class="sub">英語で書くと？</p><p class="ja">${x.j}</p></div>${k==='D'?`<div class="ex"><p class="en">${x.e.replace('{}','____')}</p><p class="sub">${x.t}</p></div>`:''}
     <form id="f" class="gap"><p id="how" style="text-align:center;font-weight:700"></p><div class="fld"><div class="sl" id="sl" aria-hidden="true"></div><input id="inp" maxlength="${x.w.length}" aria-describedby="how" aria-label="英単語を入力" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" inputmode="email" enterkeyhint="done"></div><button class="go">答える</button><div class="row"><button type="button" id="idk">わからない</button>${k==='D'&&!['test','boss'].includes(Q.mode)?'<button type="button" id="hb">最初の1文字を見る</button>':''}</div></form><p id="ms" class="res ng" role="status"></p>`;
   }
-  const pw=app.querySelector('.top .bar i')?.style.width;app.innerHTML=`<div class="in gap">${head}${h}</div><div id="fb" class="gap" aria-live="polite"></div>`;scrollTo(0,0);
+  const pw=app.querySelector('.top .bar i')?.style.width;app.innerHTML=`<div class="in gap">${head}${it.rev?`<p class="sub" id="stp" style="text-align:center;margin-bottom:-18px">${STEP[S.c[it.w].g]}</p>`:''}${h}</div><div id="fb" class="gap" aria-live="polite"></div>`;scrollTo(0,0);
   const bi=app.querySelector('.top .bar i');if(pw&&bi){bi.style.setProperty('--w',pw);bi.style.animation='grow .25s cubic-bezier(.2,0,0,1)'}
   $('#quit').onclick=ev=>{const b=ev.currentTarget;if(M==='boss'&&Q.i&&!b.dataset.y){b.dataset.y=1;b.textContent='本当にやめる';return}tick();save();M==='endless'||(M==='boss'&&Q.i)?done():show('home')};
   if($('#say'))$('#say').onclick=()=>say(x.w);
@@ -407,7 +415,7 @@ function answer(it,x,g,note){
     if(!ok){if(!it.rev)Q.miss[w]=1;again()}
     else if(it.fin&&!S.c[w]){S.c[w]=newCard(Q.miss[w]?1:3);logOf(Q.day).nw++;Q.nw++}
   }
-  if(mode==='diag'){if(ok){S.c[w]??={s:7,d:5,l:2,last:day(),due:day()+1+Q.known++%7,lap:0,m:0}}S.dg++}
+  if(mode==='diag'){if(ok){S.c[w]??={s:7,d:5,l:2,g:2,last:day(),due:day()+1+Q.known++%7,lap:0,m:0}}S.dg++}
   if(mode==='test'&&!ok)grade(S.c[w],1,true);
   if(mode==='weak'&&!ok&&!it.re)again();
   const fast=mode==='boss'||mode==='endless';
@@ -427,7 +435,7 @@ function answer(it,x,g,note){
 }
 function done(){
   const m=Q.mode;if(m==='test'&&Q.n)S.tests.push({d:day(),ok:Q.ok,n:Q.n});if(m==='day')S.done[Q.day]=1;if(m==='late'){S.done[Q.day]=3;const l=today();l.mk=(l.mk||0)+1}save();plan();const up=earned()-Q.pt;
-  const L=today(),msg={day:`今日は${Q.nw}語を新しく覚え、${L.a}問に答えました。`,late:`${dstr(Q.day)}に残した分が終わりました。`,diag:`診断が終わりました。知っていた単語は${Q.known}語です。残りを毎日少しずつ覚えます。`,test:`${Q.n}問中${Q.ok}問正解。間違えた単語は明日の復習に入ります。`,weak:`${Q.n}問練習しました。`,boss:Q.win?'100問連続正解。BOSSを倒しました。':`${Q.ok}問連続正解。BOSSの体力は残り${100-Q.ok}でした。最高記録は${S.bb}問です。`,endless:`${Q.n}問やって、${Q.ok}問正解。あと${100-S.en%100}問の正解で次の1ポイントです。`}[m];
+  const L=today(),msg={day:`今日は${Q.nw}語を新しく覚え、${L.a}問に答えました。${Q.nw?'新しい単語は、明日・三日後・一週間後にもう一度問います。':''}`,late:`${dstr(Q.day)}に残した分が終わりました。`,diag:`診断が終わりました。知っていた単語は${Q.known}語です。残りを毎日少しずつ覚えます。`,test:`${Q.n}問中${Q.ok}問正解。間違えた単語は明日の復習に入ります。`,weak:`${Q.n}問練習しました。`,boss:Q.win?'100問連続正解。BOSSを倒しました。':`${Q.ok}問連続正解。BOSSの体力は残り${100-Q.ok}でした。最高記録は${S.bb}問です。`,endless:`${Q.n}問やって、${Q.ok}問正解。あと${100-S.en%100}問の正解で次の1ポイントです。`}[m];
   const dq=m==='day'||m==='late',good=m==='boss'&&Q.win,word=dq?['ふむ。終えたか。','当然のことだ。','悪くない。','続けよ。明日もだ。'][Q.day%4]:m==='boss'?(Q.win?'……ほう。':'出直せ。'):m==='test'?(Q.ok===Q.n?'……ほう。':'間違えた分は、明日また問う。'):'よかろう。';
   const keen=good||(m==='test'&&Q.ok===Q.n);
   app.innerHTML=`<div class="hero" style="min-height:100vh;min-height:100dvh;display:grid;align-items:center"><div class="in now2">${m==='boss'&&!Q.win?`<div style="width:120px">${foe(100-Q.ok)}</div>`:dq?`<div class="peel" aria-hidden="true">${new Date(Q.day*864e5).getUTCDate()}<i>✓</i></div>`:''}<div><div class="orc" style="margin:0 0 12px"><p>${word}</p></div><div style="width:240px;margin:auto">${cat(keen?'keen':'calm')}</div></div><h2 style="font-size:30px">${m==='boss'?(Q.win?'100問連続正解':'BOSSの勝ち'):m==='test'?`${Math.round(Q.ok/Q.n*100)}点`:m==='late'?'残した分は終わり':dq?'今日の分は終わり':'ここまで'}</h2><p>${msg}${up>0?`<br><small>${up}ポイントたまりました</small>`:''}</p><button class="go" id="ok">戻る</button></div></div>`;
@@ -448,7 +456,7 @@ function words(){
 const copy=async(t,b)=>{try{await navigator.clipboard.writeText(t);b.textContent='コピーしました'}catch(e){const a=document.createElement('textarea');a.value=t;a.rows=6;a.readOnly=true;b.after(a);a.select();b.textContent='下の文字を長押しでコピー'}};
 function stats(){
   const D=[...Array(7)].map((_,i)=>day()-6+i),g=D.map(d=>S.log[d]||{a:0,ok:0,ms:0,nw:0}),mx=Math.max(1,...g.map(x=>x.a)),sum=k=>g.reduce((s,x)=>s+x[k],0),a=sum('a'),m=Object.values(S.c).filter(c=>c.m).length,mins=Math.round(sum('ms')/6e4),lt=S.tests.at(-1);
-  const sn=Object.keys(S.c).length;app.innerHTML=`<div class="in gap"><h1>${a?`この7日間で${g.filter(x=>x.a).length}日学習しました`:'この7日間は、まだ学習していません'}</h1><div class="gap" style="margin:8px 0 12px"><div class="bar"><i style="width:${m/W.length*100}%"></i><i style="width:${(sn-m)/W.length*100}%"></i></div><p>${W.length}語のうち、習得${m}語・学習中${sn-m}語</p></div><div class="nums"><div><b>${a}</b>問</div><div><b>${mins}</b>分</div><div><b>${a?Math.round(sum('ok')/a*100):0}</b>%正解</div></div>
+  const sn=Object.keys(S.c).length;app.innerHTML=`<div class="in gap"><h1>${a?`この7日間で${g.filter(x=>x.a).length}日学習しました`:'この7日間は、まだ学習していません'}</h1><div class="gap" style="margin:8px 0 12px"><div class="bar"><i style="width:${m/W.length*100}%"></i><i style="width:${(sn-m)/W.length*100}%"></i></div><p>${W.length}語のうち、習得${m}語・学習中${sn-m}語</p></div><h2>記憶の段</h2><div class="mem">${[['短期（翌日）',1],['中期（三日後）',2],['長期（一週間後）',3]].map(([t,g])=>{const k=Object.values(S.c).filter(c=>c.g>=g).length;return `<span>${t}</span><div class="bar"><i style="width:${sn?k/sn*100:0}%"></i></div><b>${k}語</b>`}).join('')}</div><p class="sub">それぞれの確認に正解した語数。間違えると、翌日の確認からやり直します。</p><div class="nums"><div><b>${a}</b>問</div><div><b>${mins}</b>分</div><div><b>${a?Math.round(sum('ok')/a*100):0}</b>%正解</div></div>
   <div><p class="sub">1日に答えた問題数</p><div class="days">${g.map((x,i)=>`<div class="${i===6?'t':''}">${x.a}<i style="height:${x.a/mx*70}px"></i>${dstr(D[i])}</div>`).join('')}</div></div>
   <h2 style="margin-top:20px">週のテスト</h2>${S.tests.length?S.tests.slice(-5).reverse().map(t=>`<div class="row"><span>${dstr(t.d)}</span><b>${t.ok} / ${t.n}問</b></div>`).join(''):'<p class="sub">まだ受けていません。</p>'}
   <h2 style="margin-top:20px">苦手な単語</h2><p>${weak().map(w=>`<span class="en">${w}</span>（${by[w].j}）`).join('、')||'<span class="sub">2回以上間違えた単語がここに出ます。</span>'}</p>
@@ -474,14 +482,14 @@ function prize(){
     if(d.undo){S.use.splice(d.undo,1);re()}};
 }
 function set(){
-  app.innerHTML=`<div class="in gap"><h1>設定</h1><label>1日の新しい単語<select id="n">${[5,10,15,20].map(n=>`<option value="${n}" ${n===S.cfg.n?'selected':''}>${n}語（1日 約${({5:10,10:20,15:30,20:40})[n]}分）</option>`).join('')}</select></label>
+  app.innerHTML=`<div class="in gap"><h1>設定</h1><label>モード（毎日の新しい単語）<select id="n">${Object.entries(LV).map(([n,[t,m]])=>`<option value="${n}" ${+n===S.cfg.n?'selected':''}>${t}：${n}語（1日 約${m}分）</option>`).join('')}</select></label>
   <label class="tg">発音の自動再生<input type="checkbox" role="switch" id="au" ${S.cfg.auto?'checked':''}></label>${canSay?'<button id="ts">音が出るか確かめる</button>':'<p class="sub">この端末では音声が使えないため、音の問題は文字で出します。</p>'}
   <h2 style="margin-top:20px" id="mh">猫の知らせ</h2><p class="sub">前の日の分が残っていると、朝8時に猫がメールで教えます。残した日が続くと、2日で2通、3日で3通と増えます（最大10通）。1日分を終えると止まります。</p><div id="mx" class="gap"></div>
   <h2 style="margin-top:20px">記録の控え</h2><p class="sub">記録はこの端末だけに保存されます。ときどき控えをコピーして、メモに残してください。</p><button id="bk">控えをコピー</button><label>控えから戻す<textarea id="rs" rows="3" placeholder="コピーした控えを貼り付け"></textarea></label><button id="rb">この控えで上書きする</button><p id="rm" role="status"></p>
   <h2 style="margin-top:20px">使い方</h2><button id="gd">猫の話をもう一度聞く</button>
   <h2 style="margin-top:20px">最初からやり直す</h2><p class="sub">ポイントとごほうび、おうちの人の番号も消えます。</p><div id="rw" class="gap"><button id="rx">記録をすべて消す</button></div>
   <p class="sub">試作版・100語。意味と例文はAIが作成したもので、教科書との照合前です。</p></div>`;
-  $('#n').onchange=e=>{S.cfg.n=+e.target.value;save();toast(`1日${S.cfg.n}語に変えました`)};$('#au').onchange=e=>{S.cfg.auto=e.target.checked;save()};
+  $('#n').onchange=e=>{S.cfg.n=+e.target.value;save();toast(`${LV[S.cfg.n][0]}モードに変えました`)};$('#au').onchange=e=>{S.cfg.auto=e.target.checked;save()};
   if($('#ts'))$('#ts').onclick=()=>say('Hello. This is a test.');
   $('#bk').onclick=e=>copy(JSON.stringify({...S,mail:undefined,pin:undefined}),e.target);
   $('#rb').onclick=()=>{try{const o=JSON.parse($('#rs').value);if(!valid(o))throw 0;o.mail=S.mail;o.pin=S.pin;S=o;fit();save();plan();$('#rm').textContent='記録を戻しました。'}catch(e){$('#rm').textContent='控えとして読み取れませんでした。全文を貼り付けてください。'}};
