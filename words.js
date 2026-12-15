@@ -8,36 +8,36 @@ understand|動|2|理解する|Do you {} this question?|この問題が分かり�
 borrow|動|2|借りる|Can I {} your eraser?|消しゴムを借りてもいいですか。
 return|動|2|戻る、返す|I have to {} this book today.|今日この本を返さなければならない。
 arrive|動|2|到着する|The train will {} at six.|電車は6時に到着します。
-leave|動|2|去る、出発する|We {} home at seven every morning.|私たちは毎朝7時に家を出ます。
+leave|動|2|去る、出発する、残す|We {} home at seven every morning.|私たちは毎朝7時に家を出ます。
 build|動|2|建てる、造る|They will {} a new bridge here.|彼らはここに新しい橋を造ります。
-break|動|2|壊す、割る|Be careful not to {} the glass.|コップを割らないように気をつけて。
+break|動|2|壊す、割る、壊れる|Be careful not to {} the glass.|コップを割らないように気をつけて。
 carry|動|2|運ぶ|Please help me {} this box.|この箱を運ぶのを手伝ってください。
 choose|動|2|選ぶ|You can {} one color.|色を1つ選べます。
 collect|動|2|集める|I {} old coins.|私は古い硬貨を集めています。
-communicate|動|2|意思を伝え合う|We {} by email.|私たちはメールで連絡を取り合います。
-continue|動|2|続ける|Let's {} the game after lunch.|昼食後に試合を続けよう。
+communicate|動|2|意思を伝え合う、連絡し合う|We {} by email.|私たちはメールで連絡を取り合います。
+continue|動|2|続ける、続く|Let's {} the game after lunch.|昼食後に試合を続けよう。
 create|動|2|創造する、作り出す|She wants to {} a new game.|彼女は新しいゲームを作りたがっている。
-develop|動|2|発達させる、開発する|They want to {} a new robot.|彼らは新しいロボットを開発したがっている。
+develop|動|2|発達させる、発達する、開発する|They want to {} a new robot.|彼らは新しいロボットを開発したがっている。
 disappear|動|2|消える、いなくなる|Some animals may {} from the earth.|地球から姿を消す動物がいるかもしれない。
 discover|動|2|発見する|Scientists {} new stars every year.|科学者は毎年新しい星を発見する。
 follow|動|2|ついて行く、従う|Please {} me.|私について来てください。
 grow|動|2|成長する、育てる|Tomatoes {} well in summer.|トマトは夏によく育つ。
-guess|動|2|推測する|Can you {} my age?|私の年齢を当てられますか。
+guess|動|2|推測する、当てる|Can you {} my age?|私の年齢を当てられますか。
 happen|動|2|起こる|What will {} next?|次に何が起こるだろう。
 hold|動|2|手に持つ、開催する|Please {} my bag for a minute.|少しの間かばんを持っていてください。
-improve|動|2|改善する、上達させる|I want to {} my English.|英語を上達させたい。
+improve|動|2|改善する、上達させる、上達する|I want to {} my English.|英語を上達させたい。
 introduce|動|2|紹介する|Let me {} my friend.|友達を紹介させてください。
 invite|動|2|招待する|Let's {} Ken to the party.|ケンをパーティーに招待しよう。
 join|動|2|参加する、加わる|Do you want to {} our team?|私たちのチームに入りたいですか。
 protect|動|2|守る、保護する|We must {} the forest.|私たちは森を守らなければならない。
 receive|動|2|受け取る|You will {} a letter soon.|まもなく手紙を受け取るでしょう。
-save|動|2|救う、節約する|Turn off the light to {} energy.|エネルギー節約のために明かりを消して。
+save|動|2|救う、節約する、（お金を）ためる|Turn off the light to {} energy.|エネルギー節約のために明かりを消して。
 share|動|2|共有する、分け合う|Let's {} this pizza.|このピザを分け合おう。
 solve|動|2|解決する、解く|He can {} any math problem.|彼はどんな数学の問題でも解ける。
 spend|動|2|過ごす、費やす|I {} an hour on homework every day.|毎日宿題に1時間使う。
 support|動|2|支える、支援する|My parents always {} me.|両親はいつも私を支えてくれる。
 throw|動|2|投げる|Don't {} stones into the river.|川に石を投げてはいけない。
-wear|動|2|着る、身につけている|We {} a uniform at school.|学校では制服を着ます。
+wear|動|2|身につけている、着ている|We {} a uniform at school.|学校では制服を着ます。
 worry|動|2|心配する|Don't {} about the test.|テストのことは心配しないで。
 accident|名|2|事故|There was a car {} near the station.|駅の近くで自動車事故があった。
 advice|名|2|助言、忠告|Thank you for your {}.|助言をありがとう。
@@ -101,10 +101,10 @@ quickly|副|2|速く、すばやく|He finished his homework {}.|彼は宿題を
 suddenly|副|2|突然|It {} started to rain.|突然雨が降り始めた。
 zero|数|1|0|The score was three to {}.|得点は3対0だった。
 baseball|名|1|野球|He plays {} well.|彼は野球が上手だ。
-fried chicken|名|1|フライドチキン、とりのから揚げ|We ate {} at the party.|パーティーでフライドチキンを食べた。
+fried chicken|名|1|フライドチキン|We ate {} at the party.|パーティーでフライドチキンを食べた。
 pencil|名|1|鉛筆|I need a {}.|鉛筆が必要だ。
 start|動|1|始まる、始める|School will {} at eight.|学校は8時に始まる。
-for|前|1|〜のために、〜の間|This is {} you.|これはあなたへのものです。
+for|前|1|〜のために、〜への、〜の間|This is {} you.|これはあなたへのものです。
 son|名|1|息子|They have a {}.|彼らには息子がいる。
 grandfather|名|1|祖父|My {} is 75.|祖父は75歳だ。
 do|動|1|する|What do you {} on Sundays?|日曜日は何をしますか。
@@ -115,7 +115,7 @@ yesterday|副|1|昨日|I was sick {}.|昨日は具合が悪かった。
 gorilla|名|1|ゴリラ|The {} is strong.|ゴリラは強い。
 sun|名|1|太陽|The {} is bright.|太陽がまぶしい。
 show|動|1|見せる、（名詞で）ショー|Please {} me your notebook.|ノートを見せてください。
-have|動|1|持っている、食べる|I {} two sisters.|私には姉妹が2人いる。
+have|動|1|持っている、食べる、（兄弟などが）いる|I {} two sisters.|私には姉妹が2人いる。
 date|名|1|日付|What's the {} today?|今日は何日ですか。
 cry|動|1|泣く、叫ぶ|Don't {}.|泣かないで。
 I|代|1|私は|{} like music.|私は音楽が好きだ。
@@ -133,7 +133,7 @@ day|名|1|日、1日|Have a nice {}.|よい1日を。
 green tea|名|1|緑茶|I drink {} every day.|毎日緑茶を飲む。
 banana|名|1|バナナ|Monkeys like {} chips.|サルはバナナチップスが好きだ。
 kitchen|名|1|台所|Mom is in the {}.|お母さんは台所にいる。
-here|副|1|ここに|Come {}.|ここに来て。
+here|副|1|ここに、ここで、ここへ|Come {}.|ここに来て。
 shy|形|1|恥ずかしがりの|He is very {}.|彼はとても恥ずかしがりだ。
 farmer|名|1|農場経営者、農家の人|My uncle is a {}.|おじは農家だ。
 thirty|数|1|30|It's seven {}.|7時30分だ。
@@ -166,9 +166,9 @@ near|前|1|〜の近くに|I live {} the sea.|私は海の近くに住んでい�
 birthday|名|1|誕生日|Happy {}!|誕生日おめでとう。
 idea|名|1|考え、アイデア|I have a good {}.|よい考えがある。
 nose|名|1|鼻|The dog has a wet {}.|犬の鼻はぬれている。
-left|名|1|左、（動詞で）leave の過去形|Turn {} at the bank.|銀行を左に曲がって。
+left|副|1|左へ、左に（名詞で「左」、動詞で leave の過去形）|Turn {} at the bank.|銀行を左に曲がって。
 sweet|形|1|甘い|This cake is too {}.|このケーキは甘すぎる。
-you|代|1|あなたは、あなたを|Do {} like music?|あなたは音楽が好きですか。
+you|代|1|あなたは、あなたを、あなたたちは|Do {} like music?|あなたは音楽が好きですか。
 want|動|1|ほしい、〜したい（〜 to）|I {} a new bike.|新しい自転車がほしい。
 bell|名|1|ベル、鐘|The {} is ringing.|ベルが鳴っている。
 field trip|名|1|遠足、校外学習|We went on a {}.|遠足に行った。
@@ -182,14 +182,14 @@ frog|名|1|カエル|A green {} is on the leaf.|葉の上に緑のカエルが�
 name|名|1|名前|What is your {}?|お名前は何ですか。
 interesting|形|1|おもしろい、興味深い|This book is {}.|この本はおもしろい。
 feel|動|1|感じる|I {} happy today.|今日は幸せな気分だ。
-open|動|1|開ける、開いている|Please {} your textbook.|教科書を開いて。
+open|動|1|開ける、開く（形容詞で「開いている」）|Please {} your textbook.|教科書を開いて。
 hair|名|1|髪、毛|She has long {}.|彼女は髪が長い。
-panda|名|1|パンダ|The {} is eating bamboo.|パンダがササを食べている。
+panda|名|1|パンダ|The {} is eating bamboo.|パンダが竹を食べている。
 friendly|形|1|親しみやすい、友好的な|The people here are {}.|ここの人は親しみやすい。
 cup|名|1|カップ、茶わん|I want a {} of tea.|お茶が1杯ほしい。
-where|副|1|どこに|{} do you live?|どこに住んでいますか。
+where|副|1|どこに、どこで、どこへ|{} do you live?|どこに住んでいますか。
 dinner|名|1|夕食|We have {} at seven.|7時に夕食を食べる。
-made|過|1|作った、作られた（make の過去形・過去分詞）|My mother {} this bag.|母がこのかばんを作った。
+made|過|1|作った（make の過去形・過去分詞）|My mother {} this bag.|母がこのかばんを作った。
 enjoy|動|1|楽しむ|Did you {} the party?|パーティーを楽しみましたか。
 April|固|1|4月|School starts in {}.|学校は4月に始まる。
 sleep|動|1|眠る|I {} eight hours a day.|1日8時間眠る。
@@ -213,7 +213,7 @@ ice cream|名|1|アイスクリーム|I want {} for dessert.|デザートにア�
 eighth|数|1|8番目の|August is the {} month.|8月は8番目の月だ。
 busy|形|1|忙しい|I'm {} today.|今日は忙しい。
 daughter|名|1|娘|They have a {}.|彼らには娘が1人いる。
-hard|形|1|難しい、かたい、熱心に|Math is {} for me.|数学は私には難しい。
+hard|形|1|難しい、かたい（副詞で「熱心に」）|Math is {} for me.|数学は私には難しい。
 color|名|1|色|What {} do you like?|何色が好きですか。
 mother|名|1|母|My {} likes tea.|母はお茶が好きだ。
 hot dog|名|1|ホットドッグ|I ate a {} at the stadium.|球場でホットドッグを食べた。
@@ -223,7 +223,7 @@ juice|名|1|ジュース|I want some orange {}.|オレンジジュースがほ�
 out|副|1|外へ|Let's go {}.|外へ出よう。
 did|助|1|do の過去形（過去の疑問文などで使う）|{} you see it?|それを見ましたか。
 it|代|1|それは、それを|I like {}.|私はそれが好きだ。
-no|間|1|いいえ、1つも〜ない|{}, I don't.|いいえ、しません。
+no|間|1|いいえ（名詞の前で「1つも〜ない」）|{}, I don't.|いいえ、しません。
 house|名|1|家、住宅|My {} is near the school.|私の家は学校の近くだ。
 activity|名|1|活動|What is your favorite club {}?|好きなクラブ活動は何ですか。
 she|代|1|彼女は|{} is my sister.|彼女は私の姉だ。
@@ -251,7 +251,7 @@ May|固|1|5月|Children's Day is in {}.|こどもの日は5月だ。
 sports day|名|1|体育祭、運動会|Our {} is in May.|体育祭は5月だ。
 soda|名|1|炭酸飲料|I'd like a {}.|炭酸飲料をください。
 quiz|名|1|小テスト、クイズ|We had a {} in English.|英語の小テストがあった。
-get|動|1|得る、着く、〜になる|Where did you {} it?|それをどこで手に入れたの。
+get|動|1|得る、（〜 to で）着く、〜になる|Where did you {} it?|それをどこで手に入れたの。
 dancing|名|1|踊り、踊ること|She is good at {}.|彼女は踊りが得意だ。
 teach|動|1|教える|I want to {} math.|私は数学を教えたい。
 cat|名|1|猫|My {} sleeps all day.|私の猫は一日中寝ている。
@@ -265,9 +265,9 @@ hotel|名|1|ホテル|We stayed at a {}.|私たちはホテルに泊まった。
 swimming pool|名|1|プール|The {} opens in July.|プールは7月に開く。
 student|名|1|生徒、学生|I'm a {}.|私は生徒だ。
 Mt.|名|1|〜山|{} Fuji is beautiful.|富士山は美しい。
-of|前|1|〜の|He is a friend {} mine.|彼は私の友達だ。
+of|前|1|〜の|He is a friend {} mine.|彼は私の友達の1人だ。
 soon|副|1|すぐに、まもなく|See you {}.|またすぐに会おう。
-well|副|1|上手に、元気で|She sings {}.|彼女は上手に歌う。
+well|副|1|上手に（形容詞で「元気な」）|She sings {}.|彼女は上手に歌う。
 TV|名|1|テレビ|I watch {} after dinner.|夕食後にテレビを見る。
 red|形|1|赤い|I like the {} one.|私は赤いのが好きだ。
 find|動|1|見つける|I can't {} my key.|鍵が見つからない。
@@ -283,11 +283,11 @@ visit|動|1|訪れる|I want to {} Kyoto.|京都を訪れたい。
 see|動|1|見る、見える、会う|I can {} the sea from here.|ここから海が見える。
 glove|名|1|手袋、グローブ（片方）|I lost a {}.|手袋を片方なくした。
 building|名|1|建物|That tall {} is a hotel.|あの高い建物はホテルだ。
-fast|副|1|速く、速い|He can run {}.|彼は速く走れる。
+fast|副|1|速く（形容詞で「速い」）|He can run {}.|彼は速く走れる。
 uniform|名|1|制服|We wear a school {}.|私たちは学校の制服を着る。
 principal's office|名|1|校長室|The {} is on the first floor.|校長室は1階だ。
 night|名|1|夜|Good {}.|おやすみなさい。
-everyone|代|1|みんな、だれでも|Hello, {}.|みなさん、こんにちは。
+everyone|代|1|みんな、全員|Hello, {}.|みなさん、こんにちは。
 shopping|名|1|買い物|Let's go {}.|買い物に行こう。
 bag|名|1|かばん、袋|Whose {} is this?|これはだれのかばんですか。
 bad|形|1|悪い|I had a {} dream.|悪い夢を見た。
@@ -307,7 +307,7 @@ give|動|1|与える、あげる|I'll {} you this pen.|このペンをあげま�
 hungry|形|1|空腹の|I'm {}.|おなかがすいた。
 use|動|1|使う|Can I {} this pen?|このペンを使ってもいいですか。
 year|名|1|年、1年|I came to Japan last {}.|昨年日本に来た。
-firework|名|1|花火（1発）|That {} was beautiful.|あの花火はきれいだった。
+firework|名|1|花火（ふつう複数形 fireworks で使う）|A {} lit up the night sky.|花火が夜空を照らした。
 under|前|1|〜の下に|The cat is {} the table.|猫はテーブルの下にいる。
 meet|動|1|会う|Nice to {} you.|はじめまして。
 notebook|名|1|ノート|Write it in your {}.|ノートに書いて。
@@ -315,15 +315,15 @@ reading|名|1|読書|I like {}.|私は読書が好きだ。
 sock|名|1|くつ下（片方）|There is a hole in my {}.|くつ下に穴が開いている。
 today|副|1|今日|It's hot {}.|今日は暑い。
 water|名|1|水|Can I have some {}?|水をもらえますか。
-so|副|1|とても、そう、だから|I'm {} tired.|とても疲れた。
-are|助|1|〜です、いる（主語が you や複数）|We {} in the same class.|私たちは同じクラスだ。
+so|副|1|とても、そう（接続詞で「だから」）|I'm {} tired.|とても疲れた。
+are|助|1|〜です、いる、ある（主語が you や複数）|We {} in the same class.|私たちは同じクラスだ。
 beautiful|形|1|美しい|What a {} flower!|なんて美しい花だろう。
 goodbye|間|1|さようなら|{}, see you tomorrow.|さようなら、また明日。
 ninety|数|1|90|My grandmother is {}.|祖母は90歳だ。
 green|形|1|緑色の|The leaves are {}.|葉は緑色だ。
 United States|固|1|アメリカ合衆国|I went to the {}.|アメリカ合衆国に行った。
 fourth|数|1|4番目の|April is the {} month.|4月は4番目の月だ。
-Japanese|形|1|日本の、日本語、日本人|I speak {}.|私は日本語を話す。
+Japanese|形|1|日本の（名詞で「日本語、日本人」）|I speak {}.|私は日本語を話す。
 their|代|1|彼らの、彼女らの、それらの|This is {} house.|これは彼らの家だ。
 new|形|1|新しい|I have a {} phone.|新しい電話を持っている。
 ninth|数|1|9番目の|September is the {} month.|9月は9番目の月だ。
@@ -337,14 +337,14 @@ book|名|1|本|I read a {} yesterday.|昨日本を読んだ。
 sky|名|1|空|The {} is clear.|空は晴れている。
 music|名|1|音楽|I like {}.|私は音楽が好きだ。
 only|副|1|ただ〜だけ|I have {} 100 yen.|100円しか持っていない。
-took|過|1|取った、乗った（take の過去形）|I {} a lot of pictures.|写真をたくさん撮った。
+took|過|1|取った、乗った、（写真を）撮った（take の過去形）|I {} a lot of pictures.|写真をたくさん撮った。
 win|動|1|勝つ|We will {} the game.|私たちは試合に勝つ。
 happy|形|1|幸せな、うれしい|I'm so {}.|私はとても幸せだ。
 member|名|1|一員、部員|I'm a {} of the team.|私はチームの一員だ。
-were|過|1|〜だった（are の過去形）|They {} happy.|彼らは幸せだった。
+were|過|1|〜だった、いた、あった（are の過去形）|They {} happy.|彼らは幸せだった。
 line|名|1|線、列、路線|Please wait in {}.|列に並んでお待ちください。
 cow|名|1|牛（雌牛）|We get milk from a {}.|牛から牛乳をもらう。
-American|形|1|アメリカの、アメリカ人|She is {}.|彼女はアメリカ人だ。
+American|形|1|アメリカの（名詞で「アメリカ人」）|She is {}.|彼女はアメリカ人だ。
 cute|形|1|かわいい|Your dog is so {}.|あなたの犬はとてもかわいい。
 coffee|名|1|コーヒー|My father drinks {}.|父はコーヒーを飲む。
 why|副|1|なぜ|{} are you late?|なぜ遅れたのですか。
@@ -352,7 +352,7 @@ June|固|1|6月|It rains a lot in {}.|6月は雨が多い。
 apple|名|1|りんご|This {} is sweet.|このりんごは甘い。
 nineteen|数|1|19|My brother is {}.|兄は19歳だ。
 a.m.|副|1|午前（時刻のあとに付ける）|School starts at 8:30 {}|学校は午前8時半に始まる。
-look|動|1|見る、〜に見える|{} at this picture.|この写真を見て。
+look|動|1|見る（〜 at）、〜に見える|{} at this picture.|この写真を見て。
 dessert|名|1|デザート|What's for {}?|デザートは何ですか。
 milk|名|1|牛乳|I drink {} every morning.|毎朝牛乳を飲む。
 September|固|1|9月|{} comes after August.|9月は8月の次だ。
@@ -367,7 +367,7 @@ snake|名|1|ヘビ|I'm afraid of that {}.|あのヘビが怖い。
 doctor|名|1|医者|You should see a {}.|医者にみてもらうべきだ。
 eye|名|1|目|Something is in my {}.|目に何か入った。
 same|形|1|同じ|We are in the {} class.|私たちは同じクラスだ。
-by|前|1|〜によって、〜のそばに、〜までに|I came here {} train.|私は電車でここに来た。
+by|前|1|〜で（乗り物・手段）、〜のそばに、〜までに、〜によって|I came here {} train.|私は電車でここに来た。
 wall|名|1|壁|There is a picture on the {}.|壁に絵がかかっている。
 track and field|名|1|陸上競技|I'm on the {} team.|私は陸上部だ。
 Mrs.|名|1|〜さん、〜先生（結婚している女性）|{} Brown lives next door.|ブラウンさんは隣に住んでいる。
@@ -385,7 +385,7 @@ character|名|1|登場人物、性格|Who is your favorite {}?|好きな登場�
 ready|形|1|準備ができた|Are you {}?|準備はできましたか。
 people|名|1|人々|Many {} like sushi.|多くの人がすしを好きだ。
 candy|名|1|あめ、キャンディー|Don't eat too much {}.|あめを食べすぎないで。
-orange|名|1|オレンジ、オレンジ色の|I ate an {}.|オレンジを食べた。
+orange|名|1|オレンジ（形容詞で「オレンジ色の」）|I ate an {}.|オレンジを食べた。
 can|助|1|〜できる|I {} swim.|私は泳げる。
 dream|名|1|夢|My {} is to be a pilot.|私の夢はパイロットになることだ。
 rugby|名|1|ラグビー|He plays {}.|彼はラグビーをする。
@@ -397,22 +397,22 @@ elementary school|名|1|小学校|My sister goes to {}.|妹は小学校に通っ
 cheese|名|1|チーズ|I like {} pizza.|私はチーズピザが好きだ。
 ate|過|1|食べた（eat の過去形）|We {} pizza last night.|昨夜ピザを食べた。
 eighty|数|1|80|My grandfather is {}.|祖父は80歳だ。
-take|動|1|取る、連れて行く、（乗り物に）乗る|I {} a bus to school.|バスで学校に行く。
+take|動|1|取る、（乗り物に）乗る、（写真を）撮る、連れて行く|I {} a bus to school.|バスで学校に行く。
 Christmas Day|固|1|クリスマスの日|We eat cake on {}.|クリスマスの日にケーキを食べる。
 thank|動|1|感謝する|{} you very much.|どうもありがとう。
 photo|名|1|写真（短い言い方）|I took a {} of my cat.|猫の写真を撮った。
 fan|名|1|ファン、うちわ、扇風機|I'm a big {} of hers.|私は彼女の大ファンだ。
-chorus|名|1|合唱（部）|Our {} contest is in October.|合唱コンクールは10月だ。
+chorus|名|1|合唱、合唱団|Our {} contest is in October.|合唱コンクールは10月だ。
 gym|名|1|体育館|We play in the {}.|体育館でプレーする。
-smile|動|1|ほほえむ、（名詞で）笑顔|She always has a big {}.|彼女はいつも満面の笑顔だ。
+smile|動|1|ほほえむ（名詞で「笑顔」）|Please {} for the photo.|写真を撮るので、ほほえんでください。
 camera|名|1|カメラ|This {} is old.|このカメラは古い。
 graduation ceremony|名|1|卒業式|We sang at the {}.|卒業式で歌った。
 be|助|1|〜である、いる（原形）|I want to {} a doctor.|私は医者になりたい。
 English|名|1|英語|I study {} every day.|毎日英語を勉強する。
-hi|間|1|やあ、こんにちは（くだけた言い方）|{}, Tom.|やあ、トム。
-home|名|1|家、家庭、家に|I'm at {} now.|今、家にいる。
+hi|間|1|やあ、こんにちは（くだけたあいさつ）|{}, Tom.|やあ、トム。
+home|名|1|家、家庭（副詞で「家に、家へ」）|I'm at {} now.|今、家にいる。
 am|助|1|〜です、いる（主語が I）|I {} a student.|私は生徒です。
-funny|形|1|おかしい、おもしろい|He told a {} story.|彼はおかしな話をした。
+funny|形|1|おもしろい、こっけいな|He told a {} story.|彼はおもしろい話をした。
 will|助|1|〜するつもりだ、〜だろう|I {} help you.|お手伝いします。
 swimming|名|1|水泳|I like {}.|私は水泳が好きだ。
 bookstore|名|1|書店|There is a {} near here.|この近くに書店がある。
@@ -421,16 +421,16 @@ forty|数|1|40|The class is {} minutes long.|授業は40分だ。
 vegetable|名|1|野菜|What {} do you like?|どの野菜が好きですか。
 these|代|1|これら、これらの|{} are my books.|これらは私の本だ。
 news|名|1|知らせ、ニュース|I have good {}.|よい知らせがある。
-all|代|1|すべて、全部の|We are {} friends.|私たちはみんな友達だ。
-little|形|1|小さい、少しの|I have a {} sister.|私には妹がいる。
-sure|形|1|確信して、もちろん|Are you {}?|確かですか。
+all|代|1|すべて、みんな、全部の|We are {} friends.|私たちはみんな友達だ。
+little|形|1|小さい、年下の、少しの|I have a {} sister.|私には妹がいる。
+sure|形|1|確信して、もちろん|Are you {}?|本当ですか。
 home economics|名|1|家庭科|We cooked in {} class.|家庭科の授業で料理をした。
 dolphin|名|1|イルカ|The {} jumped high.|イルカが高く跳んだ。
 coat|名|1|コート|Put on your {}.|コートを着なさい。
 her|代|1|彼女の、彼女を|I know {} name.|私は彼女の名前を知っている。
 watermelon|名|1|スイカ|We ate {} on the beach.|浜辺でスイカを食べた。
 white|形|1|白い|I have a {} cat.|私は白い猫を飼っている。
-fifty|数|1|50|There are {} states.|州は50ある。
+fifty|数|1|50|There are {} states in the U.S.|アメリカには州が50ある。
 my|代|1|私の|This is {} room.|これは私の部屋だ。
 Dolls' Festival|固|1|ひな祭り|We celebrate the {} in March.|3月にひな祭りを祝う。
 cannot|助|1|〜できない（1語で）|I {} read this kanji.|私はこの漢字が読めない。
@@ -452,11 +452,11 @@ hot spring|名|1|温泉|This {} is famous.|この温泉は有名だ。
 rice|名|1|米、ご飯|I eat {} every day.|毎日ご飯を食べる。
 many|形|1|多くの（数えられるもの）|How {} books do you have?|本を何冊持っていますか。
 too|副|1|〜もまた、〜すぎる|I like it, {}.|私もそれが好きだ。
-clean|動|1|そうじする、きれいな|I {} my room on Sundays.|日曜日に部屋をそうじする。
+clean|動|1|そうじする（形容詞で「きれいな」）|I {} my room on Sundays.|日曜日に部屋をそうじする。
 come|動|1|来る|{} to my house.|私の家に来て。
-fun|名|1|楽しいこと|The party was {}.|パーティーは楽しかった。
+fun|名|1|楽しいこと（形容詞で「楽しい」）|We had a lot of {}.|とても楽しかった。
 pineapple|名|1|パイナップル|This {} is sour.|このパイナップルはすっぱい。
-holiday|名|1|休日、祝日|Tomorrow is a {}.|明日は祝日だ。
+holiday|名|1|休日、祝日|Tomorrow is a {}.|明日は休みだ。
 bicycle|名|1|自転車（正式な言い方）|I go to school by {}.|私は自転車で通学する。
 tired|形|1|疲れた|I'm {}.|疲れた。
 animal|名|1|動物|What {} do you like?|どの動物が好きですか。
@@ -466,13 +466,13 @@ car|名|1|車、自動車|We went there by {}.|車でそこへ行った。
 piano|名|1|ピアノ|She plays the {}.|彼女はピアノを弾く。
 thing|名|1|もの、こと|What is that {}?|あの物は何ですか。
 Sunday|固|1|日曜日|I sleep late on {}.|日曜日は遅くまで寝る。
-much|形|1|多くの（数えられないもの）、とても|How {} is this?|これはいくらですか。
+much|形|1|多くの（数えられないもの）、いくら（How 〜 で）|How {} is this?|これはいくらですか。
 meat|名|1|肉|I don't eat {}.|私は肉を食べない。
 like|動|1|好む、（前置詞で）〜のような|I {} cats.|私は猫が好きだ。
 came|過|1|来た（come の過去形）|He {} to my house.|彼は私の家に来た。
 put|動|1|置く（過去形も同じ形）|{} your bag here.|かばんをここに置いて。
 city|名|1|都市、市|Yokohama is a big {}.|横浜は大きな都市だ。
-hey|間|1|やあ、ねえ|{}, look at that!|ねえ、あれを見て。
+hey|間|1|ねえ、おい（呼びかけ）|{}, look at that!|ねえ、あれを見て。
 and|接|1|〜と、そして|I like dogs {} cats.|私は犬と猫が好きだ。
 penguin|名|1|ペンギン|The {} is swimming.|ペンギンが泳いでいる。
 supermarket|名|1|スーパーマーケット|I went to the {}.|スーパーに行った。
@@ -498,14 +498,14 @@ touch|動|1|触る|Don't {} it.|それに触らないで。
 beach|名|1|浜辺、海岸|We played on the {}.|浜辺で遊んだ。
 volleyball|名|1|バレーボール|Let's play {}.|バレーボールをしよう。
 first|数|1|1番目の、最初の|This is my {} visit.|ここに来るのは初めてだ。
-had|過|1|持っていた（have の過去形）|I {} a cold last week.|先週かぜをひいていた。
+had|過|1|持っていた、（病気に）かかっていた（have の過去形）|I {} a cold last week.|先週かぜをひいていた。
 week|名|1|週、1週間|I'll see you next {}.|来週会いましょう。
 large|形|1|大きい、広い|I'd like a {} pizza.|大きいピザをください。
 bird|名|1|鳥|A {} is singing.|鳥が鳴いている。
 got|過|1|得た、着いた（get の過去形）|I {} a letter today.|今日手紙をもらった。
 sad|形|1|悲しい|I was {} to hear that.|それを聞いて悲しかった。
 not|副|1|〜ない|I am {} a student.|私は生徒ではない。
-one|数|1|1、（代名詞で）もの|I have {} brother.|私には兄が1人いる。
+one|数|1|1、（代名詞で）もの|I have {} brother.|私には兄弟が1人いる。
 fall|動|1|落ちる、倒れる、（名詞で）秋|Be careful not to {}.|転ばないように気をつけて。
 two|数|1|2|I have {} brothers.|私には兄弟が2人いる。
 speak|動|1|話す（言語を）|Do you {} English?|英語を話しますか。
@@ -529,13 +529,13 @@ usually|副|1|ふつう、たいてい|I {} get up at six.|私はたいてい6�
 sing|動|1|歌う|Let's {} together.|一緒に歌おう。
 monkey|名|1|サル|A {} took my banana.|サルが私のバナナを取った。
 exciting|形|1|わくわくさせる|The game was {}.|試合はわくわくするものだった。
-tell|動|1|話す、教える、伝える|Please {} me your name.|名前を教えてください。
+tell|動|1|（人に）伝える、教える|Please {} me your name.|名前を教えてください。
 soup|名|1|スープ|This {} is hot.|このスープは熱い。
 straight|副|1|まっすぐに|Go {} and turn left.|まっすぐ行って左に曲がって。
 child|名|1|子ども（1人）|He is an only {}.|彼は一人っ子だ。
 month|名|1|（暦の）月、1か月|I read two books a {}.|私は1か月に本を2冊読む。
 smartphone|名|1|スマートフォン|I don't have a {}.|スマートフォンは持っていない。
-class|名|1|授業、クラス|We have six {} hours today.|今日は授業が6時間ある。
+class|名|1|授業、クラス|I have an English {} today.|今日は英語の授業がある。
 family|名|1|家族|I love my {}.|私は家族が大好きだ。
 who|代|1|だれ|{} is that man?|あの男の人はだれですか。
 back|副|1|後ろへ、戻って|I'll be {} soon.|すぐに戻ります。
@@ -587,10 +587,10 @@ the|冠|1|その、例の|{} sun is bright.|太陽はまぶしい。
 sour|形|1|すっぱい|This lemon is {}.|このレモンはすっぱい。
 bat|名|1|バット、コウモリ|I need a new {}.|新しいバットが必要だ。
 tenth|数|1|10番目の|October is the {} month.|10月は10番目の月だ。
-drink|動|1|飲む、飲み物|I {} milk every day.|毎日牛乳を飲む。
+drink|動|1|飲む（名詞で「飲み物」）|I {} milk every day.|毎日牛乳を飲む。
 taxi|名|1|タクシー|Let's take a {}.|タクシーに乗ろう。
 excited|形|1|わくわくした|I'm {} about the trip.|旅行にわくわくしている。
-has|助|1|have の三人称単数の形|She {} a brother.|彼女には兄がいる。
+has|動|1|have の三人称単数の形|She {} a brother.|彼女には兄弟が1人いる。
 please|間|1|どうぞ、お願いします|Water, {}.|水をお願いします。
 Ms.|名|1|〜さん、〜先生（女性）|{} Sato teaches music.|佐藤先生は音楽を教えている。
 post office|名|1|郵便局|Is there a {} near here?|この近くに郵便局はありますか。
@@ -639,16 +639,16 @@ March|固|1|3月|We graduate in {}.|私たちは3月に卒業する。
 travel|動|1|旅行する|I want to {} around the world.|世界中を旅行したい。
 Mr.|名|1|〜さん、〜先生（男性）|{} Suzuki is our teacher.|鈴木先生は私たちの先生だ。
 ticket|名|1|切符、券|I bought a {}.|切符を買った。
-zebra|名|1|シマウマ|A {} has black and white lines.|シマウマには白黒のしまがある。
+zebra|名|1|シマウマ|A {} has black and white stripes.|シマウマには白黒のしまがある。
 kind|形|1|親切な、（名詞で）種類|He is {} to everyone.|彼はだれにでも親切だ。
 country|名|1|国|What {} are you from?|どの国の出身ですか。
 Halloween|固|1|ハロウィーン|{} is on October 31.|ハロウィーンは10月31日だ。
-was|過|1|〜だった（am, is の過去形）|I {} busy yesterday.|昨日は忙しかった。
+was|過|1|〜だった、いた、あった（am, is の過去形）|I {} busy yesterday.|昨日は忙しかった。
 mountain|名|1|山|We climbed the {}.|私たちはその山に登った。
 world|名|1|世界|It is famous all over the {}.|それは世界中で有名だ。
 tiger|名|1|トラ|The {} is big.|そのトラは大きい。
 next|形|1|次の、隣の|See you {} week.|また来週。
-early|副|1|早く、早い|I got up {} today.|今日は早く起きた。
+early|副|1|早く（形容詞で「早い」）|I got up {} today.|今日は早く起きた。
 soft|形|1|柔らかい|This bed is {}.|このベッドは柔らかい。
 rabbit|名|1|ウサギ|The {} has long ears.|ウサギは耳が長い。
 street|名|1|通り、道|Go down this {}.|この通りを行って。
@@ -668,7 +668,7 @@ singer|名|1|歌手|She is a famous {}.|彼女は有名な歌手だ。
 cooking|名|1|料理（すること）|I like {}.|私は料理が好きだ。
 climb|動|1|登る|I want to {} Mt. Fuji.|富士山に登りたい。
 pizza|名|1|ピザ|Let's order a {}.|ピザを注文しよう。
-is|助|1|〜です、いる（主語が1人・1つ）|This {} my desk.|これは私の机です。
+is|助|1|〜です、いる、ある（主語が1人・1つ）|This {} my desk.|これは私の机です。
 recorder|名|1|リコーダー（縦笛）、録音機|I can play the {}.|私はリコーダーが吹ける。
 fly|動|1|飛ぶ|Penguins can't {}.|ペンギンは飛べない。
 hospital|名|1|病院|She works at a {}.|彼女は病院で働いている。
@@ -686,14 +686,14 @@ sixteen|数|1|16|My brother is {}.|兄は16歳だ。
 seven|数|1|7|A week has {} days.|1週間は7日ある。
 there|副|1|そこに、（〜 is で）〜がある|{} is a park near here.|この近くに公園がある。
 classroom|名|1|教室|Our {} is on the second floor.|私たちの教室は2階だ。
-dance|動|1|踊る、ダンス|I can {} well.|私は上手に踊れる。
+dance|動|1|踊る（名詞で「ダンス」）|I can {} well.|私は上手に踊れる。
 star|名|1|星、スター|I saw a bright {}.|明るい星を見た。
 brown|形|1|茶色の|He has {} eyes.|彼は茶色の目をしている。
 hundred|数|1|100|I have one {} yen.|私は100円持っている。
 yes|間|1|はい|{}, I do.|はい、そうです。
 delicious|形|1|とてもおいしい|This soup is {}.|このスープはとてもおいしい。
 lion|名|1|ライオン|The {} is sleeping.|ライオンが眠っている。
-Chinese|形|1|中国の、中国語|I can speak {}.|私は中国語が話せる。
+Chinese|形|1|中国の（名詞で「中国語、中国人」）|I can speak {}.|私は中国語が話せる。
 bring|動|1|持ってくる、連れてくる|{} your lunch tomorrow.|明日は昼食を持ってきて。
 about|前|1|〜について、およそ|Tell me {} your school.|あなたの学校について話して。
 social studies|名|1|社会科|I like {}.|私は社会科が好きだ。
@@ -704,30 +704,30 @@ oops|間|1|おっと、しまった|{}, I dropped it.|おっと、落としち�
 sunny|形|1|晴れた、日当たりのよい|It's {} today.|今日は晴れだ。
 tea|名|1|お茶、紅茶|I'd like some {}.|お茶をください。
 boy|名|1|少年、男の子|That {} is my brother.|あの男の子は私の弟だ。
-interested|形|1|興味を持った|I'm {} in science.|私は理科に興味がある。
+interested|形|1|興味がある|I'm {} in science.|私は理科に興味がある。
 New Zealand|固|1|ニュージーランド|{} has many sheep.|ニュージーランドには羊が多い。
 flower|名|1|花|This {} smells good.|この花はよい香りがする。
-any|形|1|いくつかの、どんな〜も|Do you have {} questions?|何か質問はありますか。
+any|形|1|何か（疑問文）、1つも〜ない（否定文）、どんな〜でも|Do you have {} questions?|何か質問はありますか。
 sweater|名|1|セーター|This {} is warm.|このセーターは暖かい。
 drum|名|1|太鼓、ドラム|He plays the {}.|彼は太鼓をたたく。
 Wednesday|固|1|水曜日|I have a test on {}.|水曜日にテストがある。
 sixty|数|1|60|One hour has {} minutes.|1時間は60分だ。
 special|形|1|特別な|Today is a {} day.|今日は特別な日だ。
-how|副|1|どのように、どう|{} do you go to school?|どうやって学校に行きますか。
+how|副|1|どのように、どう、どれくらい|{} do you go to school?|どうやって学校に行きますか。
 plan|名|1|計画、予定|Do you have a {} for Sunday?|日曜日の予定はありますか。
 really|副|1|本当に|I {} like this song.|私は本当にこの歌が好きだ。
 cut|動|1|切る（過去形も同じ形）|{} the paper in half.|紙を半分に切って。
 present|名|1|贈り物、（形容詞で）現在の|I got a birthday {}.|誕生日プレゼントをもらった。
 food|名|1|食べ物|Japanese {} is healthy.|日本の食べ物は健康によい。
 group|名|1|集団、グループ|Make a {} of four.|4人のグループを作って。
-talk|動|1|話す、しゃべる|Let's {} about the plan.|計画について話そう。
+talk|動|1|話す、しゃべる（〜 about）|Let's {} about the plan.|計画について話そう。
 purple|形|1|紫色の|She likes {} flowers.|彼女は紫の花が好きだ。
 an|冠|1|1つの、ある（母音の前）|I ate {} apple.|私はりんごを1個食べた。
 practice|動|1|練習する、（名詞で）練習|I {} the piano every day.|毎日ピアノを練習する。
 they|代|1|彼らは、彼女らは、それらは|{} are my friends.|彼らは私の友達だ。
 with|前|1|〜と一緒に、〜を使って|I play {} my dog.|私は犬と遊ぶ。
 brother|名|1|兄、弟|My {} is tall.|兄は背が高い。
-old|形|1|古い、年をとった|This temple is very {}.|この寺はとても古い。
+old|形|1|古い、年をとった、〜歳の|This temple is very {}.|この寺はとても古い。
 Christmas|固|1|クリスマス|Merry {}!|メリークリスマス。
 our|代|1|私たちの|This is {} school.|これは私たちの学校だ。
 skate|動|1|スケートをする|I can't {} well.|私はうまくスケートができない。
@@ -809,7 +809,7 @@ OK|間|1|よろしい、分かった|{}, let's go.|分かった、行こう。
 help|動|1|助ける、手伝う|Can you {} me?|手伝ってくれますか。
 teacher|名|1|先生、教師|He is my English {}.|彼は私の英語の先生だ。
 small|形|1|小さい|I live in a {} town.|私は小さな町に住んでいる。
-because|接|1|なぜなら〜だから|I'm happy {} we won.|勝ったのでうれしい。
+because|接|1|〜なので、なぜなら〜だから|I'm happy {} we won.|勝ったのでうれしい。
 river|名|1|川|We swam in the {}.|川で泳いだ。
 lake|名|1|湖|We swam in the {}.|湖で泳いだ。
 dish|名|1|料理、皿|This is my favorite {}.|これは私の好きな料理だ。
@@ -849,7 +849,7 @@ internet|名|2|インターネット|I found it on the {}.|インターネット
 wife|名|2|妻|His {} is a doctor.|彼の妻は医者だ。
 caught|過|2|捕まえた（catch の過去形）|He {} a big fish.|彼は大きな魚を捕まえた。
 add|動|2|加える|{} some salt to the soup.|スープに塩を少し加えて。
-since|前|2|〜以来|I have lived here {} 2015.|2015年からここに住んでいる。
+since|前|2|〜以来、〜してから|I have lived here {} 2015.|2015年からここに住んでいる。
 abroad|副|2|外国で、外国へ|I want to study {}.|私は外国で勉強したい。
 octopus|名|2|タコ|An {} has eight arms.|タコには腕が8本ある。
 list|名|2|一覧表、リスト|Make a shopping {}.|買い物リストを作って。
@@ -869,13 +869,13 @@ bench|名|2|ベンチ|Let's sit on the {}.|ベンチに座ろう。
 stapler|名|2|ホチキス|Can I use your {}?|ホチキスを使ってもいいですか。
 shape|名|2|形|The cookie has a star {}.|そのクッキーは星の形だ。
 thousand|数|2|1000|It's one {} yen.|1000円です。
-end|名|2|終わり、終わる|This is the {} of the story.|これで物語は終わりだ。
+end|名|2|終わり（動詞で「終わる」）|This is the {} of the story.|これで物語は終わりだ。
 just|副|2|ちょうど、ただ〜だけ|I have {} finished lunch.|ちょうど昼食を終えたところだ。
 course|名|2|コース、進路（of 〜 で「もちろん」）|Of {} you can.|もちろんできますよ。
 local|形|2|地元の、地域の|I like {} food.|私は地元の食べ物が好きだ。
 flight|名|2|飛行機の便、飛行|My {} leaves at nine.|私の便は9時に出る。
 someone|代|2|だれか|{} is at the door.|だれかが玄関にいる。
-wish|動|2|願う、（名詞で）願い|Make a {}.|願い事をして。
+wish|動|2|願う（名詞で「願い」）|I {} you good luck.|幸運を祈っています。
 bitter|形|2|苦い|This coffee is {}.|このコーヒーは苦い。
 instant|形|2|即席の、即時の|I ate {} noodles.|即席めんを食べた。
 runner|名|2|走者、走る人|She is a fast {}.|彼女は走るのが速い。
@@ -898,7 +898,7 @@ agree|動|2|同意する、賛成する|I {} with you.|あなたに賛成です�
 seventeenth|数|2|17番目の|Today is the {}.|今日は17日だ。
 gift|名|2|贈り物|This is a {} for you.|これはあなたへの贈り物です。
 Earth|名|2|地球|The {} is round.|地球は丸い。
-seen|過|2|見た（see の過去分詞）|I have {} this movie.|この映画を見たことがある。
+seen|過|2|見た（see の過去分詞。have と一緒に使う）|I have {} this movie.|この映画を見たことがある。
 actually|副|2|実は、実際に|{}, I don't like coffee.|実は、私はコーヒーが好きではない。
 floor|名|2|床、階|My room is on the second {}.|私の部屋は2階だ。
 market|名|2|市場|I bought fish at the {}.|市場で魚を買った。
@@ -911,7 +911,7 @@ research|名|2|研究、調査|He does {} on space.|彼は宇宙の研究をし�
 may|助|2|〜してもよい、〜かもしれない|{} I come in?|入ってもいいですか。
 cheetah|名|2|チーター|The {} runs very fast.|チーターはとても速く走る。
 parent|名|2|親（父または母）|A {} must sign this.|親がこれに署名しなければならない。
-tour|名|2|旅行、見学|We took a {} of the city.|市内見学をした。
+tour|名|2|（見て回る）旅行、見学|We took a {} of the city.|市内見学をした。
 lettuce|名|2|レタス|I put {} in the sandwich.|サンドイッチにレタスを入れた。
 coin|名|2|硬貨|I found an old {}.|古い硬貨を見つけた。
 anything|代|2|何か、何も、何でも|Do you need {} else?|ほかに何か必要ですか。
@@ -922,7 +922,7 @@ corn|名|2|トウモロコシ|We grow {} here.|ここではトウモロコシを
 U.K.|固|2|イギリス（略した言い方）|He lives in the {}|彼はイギリスに住んでいる。
 printer|名|2|プリンター|The {} is out of paper.|プリンターの紙が切れている。
 Africa|固|2|アフリカ|Lions live in {}.|ライオンはアフリカに住んでいる。
-sound|動|2|〜に聞こえる、（名詞で）音|I heard a strange {}.|変な音が聞こえた。
+sound|動|2|〜に聞こえる（名詞で「音」）|You {} happy today.|今日はうれしそうな声だね。
 meter|名|2|メートル|The snow is one {} deep.|雪は1メートル積もっている。
 pass|動|2|渡す、通り過ぎる、合格する|Please {} me the salt.|塩を取ってください。
 harmonica|名|2|ハーモニカ|He can play the {}.|彼はハーモニカが吹ける。
@@ -949,7 +949,7 @@ scene|名|2|場面、光景|I like the last {}.|私は最後の場面が好き�
 both|代|2|両方、両方の|I like {} of them.|私は両方とも好きだ。
 point|名|2|点、要点|That's a good {}.|それはよい点だね。
 taught|過|2|教えた（teach の過去形）|She {} us English.|彼女は私たちに英語を教えた。
-taste|動|2|〜の味がする、（名詞で）味|I like the {} of lemon.|私はレモンの味が好きだ。
+taste|動|2|〜の味がする（名詞で「味」）|Does it {} good?|それはおいしいですか。
 rode|過|2|乗った（ride の過去形）|I {} a horse.|馬に乗った。
 rest|名|2|休息、残り|Take a {}.|休みなさい。
 life|名|2|生活、人生、命|{} is full of surprises.|人生は驚きに満ちている。
@@ -959,10 +959,10 @@ writer|名|2|作家、書く人|I want to be a {}.|私は作家になりたい�
 service|名|2|サービス、奉仕|The {} was very good.|サービスはとてもよかった。
 traffic accident|名|2|交通事故|He had a {}.|彼は交通事故にあった。
 maybe|副|2|たぶん、もしかすると|{} he is sick.|もしかすると彼は病気かもしれない。
-adult|名|2|大人|Two {} tickets, please.|大人の券を2枚ください。
+adult|名|2|大人|My brother is an {} now.|兄はもう大人だ。
 traffic light|名|2|信号機|Turn right at the {}.|信号を右に曲がって。
 while|接|2|〜する間に|He called {} I was out.|私が外出している間に彼が電話してきた。
-interview|動|2|インタビューする、面接|I want to {} the singer.|その歌手にインタビューしたい。
+interview|動|2|インタビューする（名詞で「面接」）|I want to {} the singer.|その歌手にインタビューしたい。
 bacon|名|2|ベーコン|I ate {} and eggs.|ベーコンと卵を食べた。
 mop|名|2|モップ|Clean the floor with a {}.|モップで床をそうじして。
 medicine|名|2|薬、医学|Take this {} after dinner.|夕食後にこの薬を飲んで。
@@ -994,7 +994,7 @@ omelet|名|2|オムレツ|I made an {}.|オムレツを作った。
 basket|名|2|かご|Put the fruit in the {}.|果物をかごに入れて。
 type|名|2|型、種類|What {} of music is this?|これはどんな種類の音楽ですか。
 must|助|2|〜しなければならない|You {} go now.|もう行かなければならない。
-heat|名|2|熱、暑さ|The {} of summer is hard.|夏の暑さは厳しい。
+heat|名|2|熱、暑さ|The summer {} is hard to bear.|夏の暑さは耐えがたい。
 round|形|2|丸い|The table is {}.|テーブルは丸い。
 hers|代|2|彼女のもの|This bag is {}.|このかばんは彼女のものだ。
 along|前|2|〜に沿って|We walked {} the river.|川に沿って歩いた。
@@ -1010,7 +1010,7 @@ Germany|固|2|ドイツ|He is from {}.|彼はドイツ出身だ。
 volunteer|名|2|ボランティア|I work as a {}.|私はボランティアとして働いている。
 power|名|2|力、電力|We believe in the {} of music.|私たちは音楽の力を信じている。
 through|前|2|〜を通り抜けて、〜を通して|We went {} the tunnel.|トンネルを通り抜けた。
-piece|名|2|1つ、1切れ|I ate a {} of cake.|ケーキを1切れ食べた。
+piece|名|2|1切れ、1枚、1つ（a 〜 of）|I ate a {} of cake.|ケーキを1切れ食べた。
 camel|名|2|ラクダ|I rode a {} in Egypt.|エジプトでラクダに乗った。
 rule|名|2|規則|We must follow the {}.|規則に従わなければならない。
 court|名|2|コート、裁判所|The tennis {} is closed.|テニスコートは閉まっている。
@@ -1019,10 +1019,10 @@ tablet|名|2|タブレット端末、錠剤|We use a {} in class.|授業でタ�
 ground|名|2|地面、運動場|The {} is wet.|地面がぬれている。
 way|名|2|方法、道|Is this the right {}?|この道で合っていますか。
 triangle|名|2|三角形|Draw a {}.|三角形をかいて。
-area|名|2|地域、区域|This {} is famous for tea.|この地域はお茶で有名だ。
+area|名|2|地域、区域、面積|This {} is famous for tea.|この地域はお茶で有名だ。
 text|名|2|文章、本文|Read the {} again.|本文をもう一度読んで。
 speed|名|2|速さ|The {} of light is amazing.|光の速さは驚くべきものだ。
-few|形|2|少しの、ほとんどない|I have a {} friends there.|そこに友達が少しいる。
+few|形|2|少しの（a 〜）、ほとんどない（a を付けないとき）|I have a {} friends there.|そこに友達が少しいる。
 cheer|動|2|応援する、元気づける|Let's {} for our team.|チームを応援しよう。
 clear|形|2|はっきりした、晴れた|Her voice was {}.|彼女の声ははっきりしていた。
 spider|名|2|クモ|A {} has eight legs.|クモには脚が8本ある。
@@ -1044,11 +1044,11 @@ said|過|2|言った（say の過去形）|She {} goodbye.|彼女はさような
 sausage|名|2|ソーセージ|I ate a {} and eggs.|ソーセージと卵を食べた。
 slow|形|2|遅い|This computer is {}.|このコンピューターは遅い。
 loud|形|2|（声や音が）大きい|The music is too {}.|音楽がうるさすぎる。
-scissors|名|2|はさみ|Cut it with {}.|はさみで切って。
+scissors|名|2|はさみ（いつも複数形）|Cut it with {}.|はさみで切って。
 newspaper|名|2|新聞|My father reads the {}.|父は新聞を読む。
 voice|名|2|声|She has a beautiful {}.|彼女は美しい声をしている。
 chart|名|2|図表|Look at the {} on page 10.|10ページの図表を見て。
-grandparent|名|2|祖父または祖母|A {} lives with us.|祖父母の1人が同居している。
+grandparent|名|2|祖父または祖母|Every {} loves their grandchildren.|祖父母はだれでも孫が大好きだ。
 set|動|2|置く、設定する（過去形も同じ形）|Please {} the table.|食卓の準備をして。
 recycle|動|2|再利用する、リサイクルする|We {} cans.|私たちは缶をリサイクルする。
 pick|動|2|選ぶ、つみ取る（〜 up で「拾う」）|Please {} up the trash.|ごみを拾ってください。
@@ -1057,27 +1057,27 @@ twentieth|数|2|20番目の|Today is the {}.|今日は20日だ。
 colorful|形|2|色とりどりの|The garden is {}.|その庭は色とりどりだ。
 appear|動|2|現れる|A rainbow will {} after the rain.|雨のあとに虹が現れるだろう。
 miss|動|2|のがす、いなくてさびしい|I'll {} you.|あなたがいないとさびしくなる。
-online|副|2|オンラインで|I bought it {}.|それをネットで買った。
+online|副|2|オンラインで、オンラインの|I bought it {}.|それをネットで買った。
 adventure|名|2|冒険|The book is about a great {}.|その本は大冒険の話だ。
-die|動|2|死ぬ|Plants {} without water.|植物は水がないと枯れる。
+die|動|2|死ぬ、枯れる|Plants {} without water.|植物は水がないと枯れる。
 crayon|名|2|クレヨン|Draw a picture with a {}.|クレヨンで絵をかいて。
 danger|名|2|危険|Many animals are in {}.|多くの動物が危険な状態にある。
 camp|名|2|キャンプ|We went to summer {}.|夏のキャンプに行った。
-front|名|2|前、正面|Wait in {} of the station.|駅の前で待って。
+front|名|2|前、正面（in 〜 of で「〜の前に」）|Wait in {} of the station.|駅の前で待って。
 eleventh|数|2|11番目の|November is the {} month.|11月は11番目の月だ。
 move|動|2|動く、引っ越す、感動させる|We will {} to Osaka.|私たちは大阪に引っ越す。
 tsunami|名|2|津波|A {} hit the town.|津波が町を襲った。
-office|名|2|事務所、会社|My mother works in an {}.|母は会社の事務所で働いている。
+office|名|2|事務所、会社|My mother works in an {}.|母は事務所で働いている。
 reader|名|2|読者|He is a fast {}.|彼は読むのが速い。
 pear|名|2|洋ナシ|I like {} juice.|私は洋ナシのジュースが好きだ。
 hurt|動|2|傷つける、痛む（過去形も同じ形）|My legs {}.|足が痛い。
 traveler|名|2|旅行者|She is a world {}.|彼女は世界を旅する人だ。
-host|名|2|（客をもてなす）主人|My {} family was kind.|ホストファミリーは親切だった。
+host|名|2|（客をもてなす）主人|Our {} was very kind.|私たちをもてなしてくれた主人は、とても親切だった。
 Thailand|固|2|タイ|I want to visit {}.|タイを訪れたい。
 dark|形|2|暗い|It's getting {}.|暗くなってきた。
 British|形|2|イギリスの、イギリス人の|He has a {} accent.|彼はイギリスなまりがある。
 beginning|名|2|始まり、最初|I liked the {} of the story.|私は物語の最初が好きだった。
-lost|過|2|失った、負けた、道に迷った（lose の過去形）|I {} my key.|鍵をなくした。
+lost|過|2|失った、負けた（lose の過去形。形容詞で「道に迷った」）|I {} my key.|鍵をなくした。
 common|形|2|共通の、よくある|It's a {} mistake.|それはよくある間違いだ。
 than|接|2|〜よりも|I'm taller {} you.|私はあなたより背が高い。
 until|前|2|〜までずっと|I slept {} noon.|正午まで寝ていた。
@@ -1095,19 +1095,19 @@ nervous|形|2|緊張した|I was {} before the speech.|スピーチの前は緊�
 graph|名|2|グラフ|Look at this {}.|このグラフを見て。
 still|副|2|まだ、それでも|It's {} raining.|まだ雨が降っている。
 apron|名|2|エプロン|Put on your {}.|エプロンを着けて。
-disagree|動|2|意見が合わない、反対する|I {} with you.|あなたに反対です。
+disagree|動|2|意見が合わない、反対する|I {} with you.|私はあなたと意見が違います。
 never|副|2|一度も〜ない、決して〜ない|I have {} eaten natto.|納豆を食べたことがない。
 sign|名|2|標識、しるし、（動詞で）署名する|That {} says "Stop."|あの標識には「止まれ」とある。
 driver|名|2|運転手|He is a taxi {}.|彼はタクシーの運転手だ。
 become|動|2|〜になる|I want to {} a teacher.|私は先生になりたい。
-cover|動|2|おおう、表紙|Snow will {} the town.|雪が町をおおうだろう。
+cover|動|2|おおう（名詞で「表紙」）|Snow will {} the town.|雪が町をおおうだろう。
 university|名|2|大学|My sister goes to a {}.|姉は大学に通っている。
 bought|過|2|買った（buy の過去形）|I {} new shoes.|新しいくつを買った。
 drawing|名|2|絵、線画|This is my {}.|これは私がかいた絵だ。
 into|前|2|〜の中へ|She went {} the room.|彼女は部屋の中へ入った。
 berry|名|2|ベリー（小さな果実）|This {} is sour.|このベリーはすっぱい。
 trouble|名|2|困難、もめごと|I'm in {}.|困っている。
-program|名|2|番組、計画|I like this TV {}.|私はこのテレビ番組が好きだ。
+program|名|2|番組、プログラム、計画|I like this TV {}.|私はこのテレビ番組が好きだ。
 poster|名|2|ポスター|We made a {} for the festival.|祭りのポスターを作った。
 even|副|2|〜でさえ|{} a child can do it.|子どもでさえそれができる。
 send|動|2|送る|I'll {} you a photo.|写真を送ります。
@@ -1132,7 +1132,7 @@ winner|名|2|勝者|Who was the {}?|勝者はだれでしたか。
 tap|動|2|軽くたたく、（画面を）タップする|{} the screen.|画面をタップして。
 note|名|2|メモ、覚え書き|She left a {} on the desk.|彼女は机にメモを残した。
 as|前|2|〜として、〜のように|He works {} a nurse.|彼は看護師として働いている。
-field|名|2|野原、競技場、分野|The boys are on the {}.|少年たちはグラウンドにいる。
+field|名|2|野原、グラウンド、分野|The boys are on the {}.|少年たちはグラウンドにいる。
 hope|動|2|望む、願う|I {} to see you soon.|近いうちに会えるといいな。
 leaf|名|2|葉（1枚）|A red {} fell.|赤い葉が1枚落ちた。
 yet|副|2|まだ（〜ない）、もう（疑問文で）|I haven't finished {}.|まだ終わっていない。
@@ -1145,7 +1145,7 @@ imagine|動|2|想像する|{} a world without war.|戦争のない世界を想�
 held|過|2|持った、開催した（hold の過去形・過去分詞）|The party was {} on Sunday.|パーティーは日曜日に開かれた。
 possible|形|2|可能な|Is it {} to change the date?|日にちを変えることは可能ですか。
 painting|名|2|（絵の具でかいた）絵|This {} is famous.|この絵は有名だ。
-design|動|2|設計する、デザイン|I want to {} clothes.|私は服をデザインしたい。
+design|動|2|設計する、デザインする|I want to {} clothes.|私は服をデザインしたい。
 chef|名|2|料理長、シェフ|He is a great {}.|彼はすばらしいシェフだ。
 hole|名|2|穴|There is a {} in my sock.|くつ下に穴が開いている。
 ink|名|2|インク|Write in black {}.|黒いインクで書いて。
@@ -1196,12 +1196,12 @@ prepare|動|2|準備する|We must {} for the test.|テストの準備をしな�
 report|名|2|報告、レポート|I wrote a {} about bees.|ハチについてレポートを書いた。
 ill|形|2|病気の|She is {} in bed.|彼女は病気で寝ている。
 sentence|名|2|文|Read this {} aloud.|この文を声に出して読んで。
-mommy|名|2|ママ|The baby said "{}."|赤ちゃんが「ママ」と言った。
+mommy|名|2|ママ|My little sister calls her {}.|妹は母をママと呼ぶ。
 tasty|形|2|おいしい、風味のよい|This bread is {}.|このパンはおいしい。
 pay|動|2|支払う|I will {} for lunch.|昼食代は私が払います。
 enough|形|2|十分な|Do we have {} time?|時間は十分ありますか。
 once|副|2|1度、かつて|I have been there {}.|そこへ1度行ったことがある。
-collection|名|2|収集品、コレクション|He has a {} of stamps.|彼は切手を集めている。
+collection|名|2|収集品、コレクション|He has a {} of stamps.|彼は切手のコレクションを持っている。
 fire station|名|2|消防署|The {} is near the park.|消防署は公園の近くだ。
 comment|名|2|意見、論評|Do you have any {}?|何か意見はありますか。
 something|代|2|何か|I want {} to drink.|何か飲み物がほしい。
@@ -1225,7 +1225,7 @@ wing|名|2|翼、羽|The bird hurt its {}.|その鳥は翼を傷めた。
 queen|名|2|女王|The {} visited Japan.|女王が日本を訪れた。
 worker|名|2|働く人、労働者|He is a hard {}.|彼は働き者だ。
 top|名|2|頂上、上部|We reached the {} of the mountain.|山の頂上に着いた。
-nearby|副|2|近くに、近くの|Is there a bank {}?|近くに銀行はありますか。
+nearby|副|2|近くに（形容詞で「近くの」）|Is there a bank {}?|近くに銀行はありますか。
 moment|名|2|瞬間、ちょっとの間|Just a {}, please.|少々お待ちください。
 U.S.|固|2|アメリカ（略した言い方）|She is from the {}|彼女はアメリカ出身だ。
 souvenir|名|2|土産、記念品|I bought a {} for you.|あなたにお土産を買った。
@@ -1238,7 +1238,7 @@ air|名|2|空気、空中|The {} is clean here.|ここは空気がきれいだ�
 vet|名|2|獣医|I want to be a {}.|私は獣医になりたい。
 ant|名|2|アリ|An {} is on the table.|テーブルの上にアリがいる。
 true|形|2|本当の|Is the story {}?|その話は本当ですか。
-off|副|2|離れて、（電気が）切れて|Please turn {} the TV.|テレビを消してください。
+off|副|2|離れて、（電気などを）切って、消して|Please turn {} the TV.|テレビを消してください。
 lose|動|2|失う、負ける|Don't {} your ticket.|切符をなくさないで。
 speaker|名|2|話す人、話し手、スピーカー|She is a good {}.|彼女は話が上手だ。
 drop|動|2|落とす、落ちる|Don't {} your phone.|電話を落とさないで。
@@ -1246,7 +1246,7 @@ India|固|2|インド|Curry came from {}.|カレーはインドから来た。
 paint|動|2|（絵の具で）かく、ペンキを塗る|I like to {} flowers.|私は花の絵をかくのが好きだ。
 kill|動|2|殺す|This can {} bugs.|これは虫を殺せる。
 side|名|2|側、側面|Walk on the right {}.|右側を歩いて。
-done|過|2|do の過去分詞（し終えた）|I have {} my homework.|宿題を終えた。
+done|過|2|し終えた（do の過去分詞。have と一緒に使う）|I have {} my homework.|宿題を終えた。
 order|動|2|注文する、（名詞で）順番、命令|Are you ready to {}?|ご注文はお決まりですか。
 anyone|代|2|だれか、だれも、だれでも|Does {} know the answer?|だれか答えを知っていますか。
 perfect|形|2|完全な、完ぺきな|Your answer is {}.|あなたの答えは完ぺきだ。
@@ -1264,7 +1264,7 @@ heart|名|2|心、心臓|She has a kind {}.|彼女は優しい心を持ってい
 pardon|間|2|何とおっしゃいましたか（〜?）|{}? Please say it again.|何ですか。もう一度言ってください。
 pair|名|2|1組、1対|I bought a {} of shoes.|くつを1足買った。
 peace|名|2|平和|We want world {}.|私たちは世界平和を望む。
-kept|過|2|保った（keep の過去形）|She {} running.|彼女は走り続けた。
+kept|過|2|保った、〜し続けた（keep の過去形）|She {} running.|彼女は走り続けた。
 shoulder|名|2|肩|My {} hurts.|肩が痛い。
 fire|名|2|火、火事|There was a {} last night.|昨夜火事があった。
 thought|過|2|思った、考えた（think の過去形）|I {} it was true.|それは本当だと思った。
@@ -1277,7 +1277,7 @@ crispy|形|2|パリパリした|The chicken is {}.|そのとり肉はパリパ�
 main|形|2|主な|This is the {} gate.|これが正門だ。
 soy sauce|名|2|しょうゆ|Put {} on the tofu.|豆腐にしょうゆをかけて。
 lonely|形|2|さびしい|I felt {} without you.|あなたがいなくてさびしかった。
-low|形|2|低い|The price is {}.|値段は安い。
+low|形|2|低い、（値段が）安い|The price is {}.|値段は安い。
 theirs|代|2|彼らのもの、彼女らのもの|The red car is {}.|赤い車は彼らのものだ。
 clap|動|2|手をたたく|{} your hands.|手をたたいて。
 knee|名|2|ひざ|I hurt my {}.|ひざを痛めた。
@@ -1290,7 +1290,7 @@ garbage|名|2|（生）ごみ|Take out the {}.|ごみを出して。
 wheelchair|名|2|車いす|He uses a {}.|彼は車いすを使っている。
 clearly|副|2|はっきりと|Please speak {}.|はっきり話してください。
 energy|名|2|エネルギー、元気|We use too much {}.|私たちはエネルギーを使いすぎる。
-performer|名|2|演奏者、役者|He is a street {}.|彼は大道芸人だ。
+performer|名|2|演奏者、役者、芸人|He is a street {}.|彼は大道芸人だ。
 Italy|固|2|イタリア|Pizza is from {}.|ピザはイタリアのものだ。
 inside|前|2|〜の中に、内側に|It's warm {} the house.|家の中は暖かい。
 toy|名|2|おもちゃ|The baby has a {}.|赤ちゃんはおもちゃを持っている。
@@ -1322,7 +1322,7 @@ mistake|名|2|間違い|I made a {}.|間違えてしまった。
 backpack|名|2|リュックサック|My {} is heavy.|私のリュックサックは重い。
 entrance|名|2|入り口|Where is the {}?|入り口はどこですか。
 bake|動|2|（オーブンで）焼く|I often {} bread.|私はよくパンを焼く。
-been|過|2|be の過去分詞|I have {} to Kyoto twice.|京都に2回行ったことがある。
+been|過|2|be の過去分詞（have 〜 to で「〜へ行ったことがある」）|I have {} to Kyoto twice.|京都に2回行ったことがある。
 circle|名|2|円、輪|Please sit in a {}.|輪になって座ってください。
 became|過|2|〜になった（become の過去形）|She {} a singer.|彼女は歌手になった。
 brought|過|2|持ってきた（bring の過去形）|She {} some cookies.|彼女はクッキーを持ってきた。
@@ -1356,8 +1356,8 @@ hunt|動|3|狩りをする|Lions {} at night.|ライオンは夜に狩りをす�
 ordinary|形|3|ふつうの|It was an {} day.|それはふつうの日だった。
 habitat|名|3|生息地|The forest is a {} for birds.|その森は鳥の生息地だ。
 spirit|名|3|精神、霊|He has a strong {}.|彼は強い精神を持っている。
-lead|動|3|導く、つながる|I will {} the team.|私がチームを率います。
-tax|名|3|税金|We pay a {} on food.|食べ物には税金がかかる。
+lead|動|3|導く、率いる、つながる|I will {} the team.|私がチームを率います。
+tax|名|3|税金|We pay a {} on food.|私たちは食べ物に税金を払う。
 judge|動|3|判断する、審査する|Don't {} a book by its cover.|見かけで判断するな。
 safely|副|3|安全に|We got home {}.|無事に家に着いた。
 bother|動|3|じゃまをする、悩ませる|Don't {} your sister.|お姉さんのじゃまをしないで。
@@ -1384,7 +1384,7 @@ progress|名|3|進歩|You are making good {}.|あなたはよく進歩してい�
 contact|動|3|連絡をとる|Please {} me by e-mail.|メールで連絡してください。
 connect|動|3|つなぐ|Trains {} the two cities.|鉄道が2つの都市をつないでいる。
 deliver|動|3|配達する|They {} pizza.|ピザを配達してくれる。
-mechanical|形|3|機械の|I have a {} pencil.|私はシャープペンシルを持っている。
+mechanical|形|3|機械の（〜 pencil で「シャープペンシル」）|I have a {} pencil.|私はシャープペンシルを持っている。
 hunting|名|3|狩り|{} is not allowed here.|ここでは狩りは禁止だ。
 disabled|形|3|障がいのある|This seat is for {} people.|この席は障がいのある人のためのものだ。
 caterpillar|名|3|イモムシ、毛虫|The {} became a butterfly.|イモムシはチョウになった。
@@ -1392,7 +1392,7 @@ envelope|名|3|封筒|Put the letter in the {}.|手紙を封筒に入れて。
 dome|名|3|丸屋根、ドーム|The {} is white.|そのドームは白い。
 genre|名|3|ジャンル、種類|What {} of music do you like?|どのジャンルの音楽が好きですか。
 tiny|形|3|とても小さい|I found a {} shell.|とても小さな貝がらを見つけた。
-himself|代|3|彼自身|He introduced {}.|彼は自己紹介した。
+himself|代|3|彼自身、自分を|He introduced {}.|彼は自己紹介した。
 furthermore|副|3|そのうえ|{}, it is free.|そのうえ、それは無料だ。
 illiterate|形|3|読み書きができない|Many people were {} then.|当時は多くの人が読み書きできなかった。
 measure|動|3|測る|{} the length of the table.|テーブルの長さを測って。
@@ -1406,29 +1406,29 @@ border|名|3|国境、境界|They crossed the {}.|彼らは国境を越えた。
 right-handed|形|3|右ききの|Most people are {}.|たいていの人は右ききだ。
 leather|名|3|革|This bag is made of {}.|このかばんは革製だ。
 fold|動|3|折る、折りたたむ|{} the paper twice.|紙を2回折って。
-variation|名|3|変化、変形|This is a {} of the old song.|これは昔の歌を変えたものだ。
+variation|名|3|変化、違い、（元を少し変えた）別の形|This is a {} of the old song.|これは昔の歌を変えたものだ。
 nowadays|副|3|このごろは|{}, many people use phones.|このごろは多くの人が電話を使う。
 stood|過|3|立っていた（stand の過去形）|He {} by the door.|彼はドアのそばに立っていた。
 freedom|名|3|自由|They fought for {}.|彼らは自由のために戦った。
 however|副|3|しかしながら|{}, it was too late.|しかし、それは遅すぎた。
 lie|動|3|横たわる、うそをつく|Don't {} to me.|私にうそをつかないで。
 instead|副|3|代わりに|Let's walk {}.|代わりに歩こう。
-couple|名|3|2つ、夫婦、カップル|An old {} lives there.|老夫婦がそこに住んでいる。
+couple|名|3|1組、夫婦（a 〜 of で「2、3の」）|An old {} lives there.|老夫婦がそこに住んでいる。
 among|前|3|（3つ以上の）〜の間で|He is popular {} students.|彼は生徒の間で人気だ。
-existence|名|3|存在|They proved the {} of water.|彼らは水の存在を証明した。
+existence|名|3|存在|They proved the {} of water on Mars.|彼らは火星に水が存在することを証明した。
 seem|動|3|〜のように思われる|You {} tired.|疲れているようだね。
 delivery|名|3|配達|Food {} is popular.|料理の配達は人気がある。
 anymore|副|3|もう〜ない（否定文で）|I don't play tennis {}.|私はもうテニスをしていない。
 non-violent|形|3|非暴力の|It was a {} protest.|それは非暴力の抗議だった。
 due|形|3|〜する予定で、期限の（〜 to で「〜のために」）|The report is {} tomorrow.|レポートの締め切りは明日だ。
-baggage|名|3|手荷物|Please check your {}.|手荷物を確認してください。
+baggage|名|3|手荷物|I have one piece of {}.|手荷物が1つあります。
 crept|過|3|忍び寄った（creep の過去形）|The cat {} into the room.|猫が部屋に忍び込んだ。
 protest|名|3|抗議|They joined the {}.|彼らは抗議に参加した。
-discussion|名|3|話し合い、討論|We had a long {}.|長い話し合いをした。
+discussion|名|3|話し合い|We had a long {}.|長い話し合いをした。
 against|前|3|〜に反対して、〜に対して|I'm {} the plan.|私はその計画に反対だ。
 jewel|名|3|宝石|The ring has a red {}.|その指輪には赤い宝石が付いている。
 stationery|名|3|文房具|I bought some {}.|文房具を買った。
-herself|代|3|彼女自身|She made it {}.|彼女は自分でそれを作った。
+herself|代|3|彼女自身、自分で|She made it {}.|彼女は自分でそれを作った。
 cloudless|形|3|雲のない|It was a {} day.|雲ひとつない日だった。
 waste|動|3|むだにする、（名詞で）廃棄物|Don't {} water.|水をむだにしないで。
 emperor|名|3|皇帝、天皇|The {} lived in Kyoto.|天皇は京都に住んでいた。
@@ -1449,7 +1449,7 @@ cleanup|名|3|清掃、片づけ|We joined the beach {}.|海岸の清掃に参�
 greatly|副|3|大いに|It {} helped us.|それは大いに役立った。
 kindness|名|3|親切|Thank you for your {}.|ご親切にありがとう。
 influence|動|3|影響を与える|Music can {} our feelings.|音楽は気持ちに影響を与えることがある。
-endangered|形|3|絶滅の危機にある|Pandas were {} animals.|パンダは絶滅危惧種だった。
+endangered|形|3|絶滅の危機にある|Many {} animals live there.|絶滅の危機にある動物が、そこに多くすんでいる。
 globe|名|3|地球、地球儀|Find Japan on the {}.|地球儀で日本を見つけて。
 represent|動|3|代表する、表す|She will {} Japan.|彼女は日本を代表する。
 unusual|形|3|ふつうでない、珍しい|This is an {} animal.|これは珍しい動物だ。
@@ -1462,7 +1462,7 @@ glacier|名|3|氷河|The {} is melting.|氷河が溶けている。
 electronic|形|3|電子の|I have an {} dictionary.|私は電子辞書を持っている。
 planet|名|3|惑星|The Earth is a beautiful {}.|地球は美しい惑星だ。
 cart|名|3|カート、荷車|Put the bags in the {}.|袋をカートに入れて。
-remove|動|3|取り除く|Please {} your shoes.|くつを脱いでください。
+remove|動|3|取り除く、（くつなどを）脱ぐ|Please {} your shoes.|くつを脱いでください。
 definitely|副|3|確かに、絶対に|I will {} come.|必ず行きます。
 bang|名|3|バンという音|The door closed with a {}.|ドアがバンと閉まった。
 South Africa|固|3|南アフリカ共和国|Mandela was from {}.|マンデラは南アフリカ出身だった。
@@ -1476,13 +1476,13 @@ colony|名|3|植民地|India was a British {}.|インドはイギリスの植民
 damage|名|3|損害、被害|The storm did great {}.|嵐は大きな被害を与えた。
 species|名|3|（生物の）種|This {} is in danger.|この種は危険な状態にある。
 crisis|名|3|危機|The country is in {}.|その国は危機にある。
-overseas|副|3|海外へ、海外の|He works {}.|彼は海外で働いている。
+overseas|副|3|海外へ、海外で（形容詞で「海外の」）|He works {}.|彼は海外で働いている。
 worth|形|3|〜の価値がある|This book is {} reading.|この本は読む価値がある。
 recommended|形|3|おすすめの|This is the {} menu.|これがおすすめのメニューだ。
 lives|名|3|命、生活（life の複数形）|Doctors save many {}.|医者は多くの命を救う。
 inventor|名|3|発明家|Edison was an {}.|エジソンは発明家だった。
 studio|名|3|スタジオ、仕事場|They are in the {}.|彼らはスタジオにいる。
-debate|名|3|討論、ディベート|We had a {} in class.|授業で討論をした。
+debate|名|3|（賛成と反対に分かれる）討論、ディベート|We had a {} in class.|授業で討論をした。
 wool|名|3|羊毛、ウール|This sweater is made of {}.|このセーターはウール製だ。
 manufacturer|名|3|製造業者、メーカー|This is a car {}.|ここは自動車メーカーだ。
 rainwater|名|3|雨水|We use {} for the garden.|庭に雨水を使う。
@@ -1497,7 +1497,7 @@ invention|名|3|発明（品）|The phone was a great {}.|電話は偉大な発�
 shelter|名|3|避難所|We went to the {}.|私たちは避難所に行った。
 accessible|形|3|利用しやすい、近づきやすい|This station is {} to everyone.|この駅は誰でも利用しやすい。
 campaign|名|3|運動、キャンペーン|They started a {} to save trees.|彼らは木を守る運動を始めた。
-invent|動|3|発明する|Who will {} the next big thing?|次の大きな物をだれが発明するだろう。
+invent|動|3|発明する|I want to {} a useful machine.|役に立つ機械を発明したい。
 reduce|動|3|減らす|We should {} waste.|ごみを減らすべきだ。
 marble|名|3|大理石|The floor is made of {}.|床は大理石でできている。
 rectangle|名|3|長方形|Draw a {}.|長方形をかいて。
@@ -1513,21 +1513,21 @@ impact|名|3|影響、衝撃|His words had a big {}.|彼の言葉は大きな影
 reflect|動|3|反射する、反映する|The words {} his feelings.|その言葉は彼の気持ちを表している。
 vendor|名|3|（路上などの）売る人|I bought it from a street {}.|それを露店の人から買った。
 ethnic|形|3|民族の|I like {} food.|私はエスニック料理が好きだ。
-article|名|3|記事|I read an {} about robots.|ロボットの記事を読んだ。
+article|名|3|記事、冠詞|I read an {} about robots.|ロボットの記事を読んだ。
 nod|動|3|うなずく|Please {} if you understand.|分かったらうなずいてください。
 African|形|3|アフリカの|I like {} music.|私はアフリカの音楽が好きだ。
 encourage|動|3|励ます|Her words {} me.|彼女の言葉は私を励ましてくれる。
 citizen|名|3|市民、国民|Every {} has rights.|すべての市民に権利がある。
-starter|名|3|初心者、先発の人、前菜|This is a {} kit.|これは初心者用セットだ。
-cause|動|3|引き起こす、原因|Heavy rain can {} floods.|大雨は洪水を引き起こすことがある。
+starter|名|3|先発の選手、前菜（〜 kit で「初心者用セット」）|This is a {} kit.|これは初心者用セットだ。
+cause|動|3|引き起こす（名詞で「原因」）|Heavy rain can {} floods.|大雨は洪水を引き起こすことがある。
 pollute|動|3|汚染する|Cars {} the air.|車は空気を汚す。
 musical|名|3|ミュージカル、（形容詞で）音楽の|We saw a {} in Tokyo.|東京でミュージカルを見た。
 coal|名|3|石炭|They burn {} for power.|発電のために石炭を燃やす。
 naughty|形|3|いたずらな|He was a {} boy.|彼はいたずらな少年だった。
 effective|形|3|効果的な|This is an {} way.|これは効果的な方法だ。
-eel|名|3|ウナギ|I ate grilled {}.|ウナギのかば焼きを食べた。
+eel|名|3|ウナギ|I ate grilled {}.|焼いたウナギを食べた。
 global|形|3|世界的な、地球全体の|This is a {} problem.|これは世界的な問題だ。
-renewable|形|3|再生可能な|Wind is {} energy.|風は再生可能エネルギーだ。
+renewable|形|3|再生可能な|Wind energy is {}.|風力エネルギーは再生可能だ。
 native|形|3|その土地に生まれた、母語の|English is her {} language.|英語は彼女の母語だ。
 reservation|名|3|予約|I'd like to make a {}.|予約をしたいのですが。
 eventually|副|3|結局は、ついに|He {} found his key.|彼はついに鍵を見つけた。
@@ -1541,11 +1541,11 @@ moreover|副|3|そのうえ、さらに|{}, it saves money.|さらに、お金�
 severe|形|3|厳しい、深刻な|We had a {} winter.|厳しい冬だった。
 discrimination|名|3|差別|We must stop {}.|差別をなくさなければならない。
 therefore|副|3|したがって|{}, we need your help.|したがって、あなたの助けが必要だ。
-human|名|3|人間、人間の|A {} has two hands.|人間には手が2つある。
+human|名|3|人間（形容詞で「人間の」）|A {} has two hands.|人間には手が2つある。
 ban|動|3|禁止する|They will {} plastic bags.|彼らはポリ袋を禁止する予定だ。
 comb|名|3|くし|I need a {} for my hair.|髪をとかすくしが必要だ。
 operation|名|3|手術、操作|She had an {} on her leg.|彼女は脚の手術を受けた。
-timekeeping|名|3|時間の管理、計時|Good {} is important.|時間の管理は大切だ。
+timekeeping|名|3|時間を守ること、計時|Good {} is important.|時間を守ることは大切だ。
 dam|名|3|ダム|They built a big {}.|大きなダムが造られた。
 ability|名|3|能力|She has the {} to sing well.|彼女には上手に歌う能力がある。
 quality|名|3|質、品質|This paper is of high {}.|この紙は質が高い。
@@ -1572,7 +1572,7 @@ knock|動|3|ノックする、たたく|Please {} on the door.|ドアをノッ�
 clothing|名|3|衣類（全体）|They sell children's {}.|子どもの衣類を売っている。
 architecture|名|3|建築|He studies {}.|彼は建築を学んでいる。
 surround|動|3|囲む|Mountains {} the town.|山が町を囲んでいる。
-sometime|副|3|（未来の）いつか、そのうち|Let's meet {} next week.|来週のいつか会おう。
+sometime|副|3|いつか、そのうち|Let's meet {} next week.|来週のいつか会おう。
 tough|形|3|困難な、丈夫な|It was a {} game.|厳しい試合だった。
 advantage|名|3|利点、有利な点|Being tall is an {} in basketball.|背が高いことはバスケで有利だ。
 animal-free|形|3|動物性のものを含まない|This cake is {}.|このケーキは動物性のものを含まない。
@@ -1608,10 +1608,10 @@ emergency|名|3|緊急事態|Use this door in an {}.|緊急時はこのドアを
 log|名|3|丸太|He sat on a {}.|彼は丸太に座った。
 ton|名|3|トン（重さの単位）|It weighs a {}.|それは1トンある。
 straw|名|3|ストロー、わら|I don't need a {}.|ストローは要りません。
-recognize|動|3|見分ける、認める|I didn't {} her.|彼女だと分からなかった。
+recognize|動|3|（見て）それと分かる、認める|I didn't {} her.|彼女だと分からなかった。
 artificial|形|3|人工の|This is an {} flower.|これは造花だ。
 unfair|形|3|不公平な|That rule is {}.|その規則は不公平だ。
-delicate|形|3|繊細な|This glass is {}.|このガラスは繊細だ。
+delicate|形|3|壊れやすい、繊細な|This glass is {}.|このガラスは壊れやすい。
 universal|形|3|すべての人のための、世界共通の|Music is a {} language.|音楽は世界共通の言葉だ。
 working|形|3|働いている、労働の|The {} hours are long.|労働時間は長い。
 author|名|3|著者、作者|Who is the {} of this book?|この本の著者はだれですか。
@@ -1621,12 +1621,12 @@ follower|名|3|支持者、フォロワー|She has one {}.|彼女にはフォロ
 freely|副|3|自由に|You can speak {}.|自由に話していい。
 material|名|3|材料、素材|What {} is this made of?|これはどんな素材でできていますか。
 exception|名|3|例外|There is one {}.|例外が1つある。
-position|名|3|位置、立場|What {} do you play?|どのポジションをやっていますか。
+position|名|3|位置、立場、（スポーツの）ポジション|What {} do you play?|どのポジションをやっていますか。
 human being|名|3|人間|Every {} needs water.|人間はだれでも水が必要だ。
 jail|名|3|刑務所|He was in {} for a year.|彼は1年間刑務所にいた。
 illustration|名|3|さし絵、イラスト|I like this {}.|私はこのイラストが好きだ。
 ethical|形|3|倫理的な|It is an {} problem.|それは倫理的な問題だ。
-critically|副|3|危機的に、批判的に|This animal is {} endangered.|この動物は絶滅の危機にある。
+critically|副|3|深刻に、批判的に|This animal is {} endangered.|この動物は絶滅の危機にある。
 chosen|過|3|選ばれた（choose の過去分詞）|She was {} as leader.|彼女はリーダーに選ばれた。
 mild|形|3|穏やかな、（味が）まろやかな|The winter is {} here.|ここの冬は穏やかだ。
 tightly|副|3|きつく、しっかりと|Hold my hand {}.|私の手をしっかり握って。
@@ -1656,10 +1656,10 @@ relate|動|3|関係がある、関連づける|These two ideas {} to each other.
 courage|名|3|勇気|You need {} to speak.|話すには勇気が必要だ。
 condition|名|3|状態、条件|The car is in good {}.|その車は状態がよい。
 well-off|形|3|裕福な|His family is {}.|彼の家は裕福だ。
-crater|名|3|（月や火山の）穴、火口|We saw a big {}.|大きな火口を見た。
+crater|名|3|（月や火山の）くぼみ、クレーター、火口|We saw a big {} on the moon.|月に大きなクレーターを見た。
 owner|名|3|所有者、持ち主|Who is the {} of this car?|この車の持ち主はだれですか。
 spread|動|3|広がる、広める（過去形も同じ形）|Let's {} the news.|その知らせを広めよう。
-site|名|3|場所、遺跡、サイト|This is a historic {}.|ここは歴史的な場所だ。
+site|名|3|（ある目的の）場所、遺跡、サイト|This is a historic {}.|ここは歴史的な場所だ。
 ignore|動|3|無視する|Don't {} the rules.|規則を無視しないで。
 entirely|副|3|完全に|It's {} different.|それは完全に違う。
 industry|名|3|産業|The car {} is big here.|ここは自動車産業が盛んだ。
@@ -1672,14 +1672,14 @@ item|名|3|品目、項目|This {} is on sale.|この品は特売中だ。
 conference|名|3|会議|She spoke at the {}.|彼女は会議で話した。
 weight|名|3|重さ、体重|The {} of this bag is 5 kg.|このかばんの重さは5キロだ。
 eco-friendly|形|3|環境にやさしい|This bag is {}.|このかばんは環境にやさしい。
-crime|名|3|犯罪|He did not do the {}.|彼はその犯罪をしていない。
+crime|名|3|犯罪|He did not commit the {}.|彼はその罪を犯していない。
 include|動|3|含む|Prices {} tax.|価格は税を含む。
 chemical|名|3|化学物質|This {} is dangerous.|この化学物質は危険だ。
-inspire|動|3|刺激を与える、ひらめかせる|His songs {} me.|彼の歌は私に刺激をくれる。
+inspire|動|3|やる気にさせる、（よい）刺激を与える|His songs {} me.|彼の歌は私をやる気にさせてくれる。
 content|名|3|内容、中身|I like the {} of the book.|その本の内容が好きだ。
 lawyer|名|3|弁護士|My aunt is a {}.|おばは弁護士だ。
 bill|名|3|請求書、紙幣|Can I have the {}, please?|お会計をお願いします。
-root|名|3|根、根源|Trees need a strong {}.|木には強い根が必要だ。
+root|名|3|根、根源|The {} of this plant is long.|この植物の根は長い。
 barrier|名|3|障壁、壁|Language can be a {}.|言葉は壁になることがある。
 violence|名|3|暴力|{} is never the answer.|暴力は決して答えではない。
 bestseller|名|3|ベストセラー|The book became a {}.|その本はベストセラーになった。
@@ -1687,7 +1687,7 @@ lullaby|名|3|子守歌|She sang a {}.|彼女は子守歌を歌った。
 slide|動|3|滑る、（名詞で）すべり台|Children {} on the snow.|子どもたちが雪の上を滑る。
 radiation|名|3|放射線、放射能|Doctors use {} carefully.|医者は放射線を注意して使う。
 conclusion|名|3|結論|What is your {}?|あなたの結論は何ですか。
-according|副|3|〜によれば（〜 to）|{} to the news, it will rain.|ニュースによれば雨が降る。
+according|前|3|〜によれば（〜 to）|{} to the news, it will rain.|ニュースによれば雨が降る。
 forever|副|3|永遠に|I'll remember it {}.|それをずっと忘れません。
 destroy|動|3|破壊する|Don't {} the forest.|森を破壊しないで。
 server|名|3|給仕係、（コンピューターの）サーバー|The {} brought our food.|給仕係が料理を運んできた。
@@ -1700,7 +1700,7 @@ relatively|副|3|比較的|It's {} cheap.|それは比較的安い。
 beauty|名|3|美しさ|The {} of Mt. Fuji is famous.|富士山の美しさは有名だ。
 amount|名|3|量、額|We use a large {} of water.|私たちは大量の水を使う。
 sustainable|形|3|持続可能な|We need a {} society.|持続可能な社会が必要だ。
-standard|名|3|標準、基準|This is the {} size.|これが標準の大きさだ。
+standard|名|3|標準、基準（形容詞で「標準の」）|This size is the {}.|この大きさが標準だ。
 belong|動|3|属する（〜 to）|I {} to the art club.|私は美術部に属している。
 sunshine|名|3|日光|Plants need {}.|植物には日光が必要だ。
 beyond|前|3|〜を越えて、〜の向こうに|The village is {} the mountain.|村は山の向こうにある。
@@ -1710,7 +1710,7 @@ responsible|形|3|責任のある|You are {} for this.|あなたにはこれの�
 survive|動|3|生き残る|How can they {}?|彼らはどうやって生き残れるだろう。
 cultural|形|3|文化の|We learned about {} differences.|文化の違いについて学んだ。
 wisdom|名|3|知恵|We can learn from old {}.|昔の知恵から学べる。
-god|名|3|神|They believe in {}.|彼らは神を信じている。
+god|名|3|神|Zeus is a Greek {}.|ゼウスはギリシャの神だ。
 independence|名|3|独立|India won its {} in 1947.|インドは1947年に独立した。
 personality|名|3|性格、個性|He has a nice {}.|彼は性格がよい。
 prohibit|動|3|禁止する（法律や規則で）|The rules {} smoking here.|規則でここでの喫煙を禁じている。
@@ -1727,4 +1727,4 @@ resource|名|3|資源|Water is an important {}.|水は重要な資源だ。
 select|動|3|選び出す|Please {} one answer.|答えを1つ選び出してください。
 essay|名|3|作文、小論文|I wrote an {} about peace.|平和について作文を書いた。
 role|名|3|役割、役|He played an important {}.|彼は重要な役割を果たした。
-release|動|3|発売する、放す|They will {} a new song.|彼らは新曲を発売する。`;
+release|動|3|発売する、公開する、放す|They will {} a new song.|彼らは新曲を発表する予定だ。`;
