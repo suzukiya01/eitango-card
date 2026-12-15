@@ -245,7 +245,7 @@ const plan=()=>{
   save();sync();
 };
 // 催促メール：送信側（Google Apps Script）のURL。空なら未接続
-const API=window.VOCAB_API||'__API__'.replace('__API__','');
+const API=window.VOCAB_API||'https://script.google.com/macros/s/AKfycbyyhlagpbyRjJWuq2qGyLyVdqeFVZqqyePPkGPW5KlGsy7M4Ug_JlgoCAuKxbofPxMV9g/exec';
 const post=async o=>{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(o)});return r.json()};
 let last='';
 const sync=async()=>{
