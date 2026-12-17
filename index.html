@@ -102,7 +102,7 @@ label{display:grid;gap:6px;font-weight:700}
 </style>
 <main id="app"></main>
 <nav id="nav"><button data-v="home"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>今日</button><button data-v="words"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="13" height="13" rx="2.5"/><path d="M8 7V6a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-3M7 12h5M7 16h3"/></svg>挑戦</button><button data-v="stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>記録</button><button data-v="prize"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M3 8h18v3H3zM12 8v12M12 8c-6 0-5-5-2.500-4.500S12 8 12 8zM12 8c6 0 5-5 2.500-4.500S12 8 12 8z"/></svg>ごほうび</button><button data-v="set"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>設定</button></nav><div id="toast" role="status"></div>
-<script src="words.js?v=4"></script>
+<script src="words.js?v=5"></script>
 <script>
 {
 // 単語データは words.js
@@ -565,7 +565,7 @@ function set(){
   <h2 style="margin-top:20px">記録の控え</h2><p class="sub">記録はこの端末だけに保存されます。ときどき控えをコピーして、メモに残してください。</p><button id="bk">控えをコピー</button><label>控えから戻す<textarea id="rs" rows="3" placeholder="コピーした控えを貼り付け"></textarea></label><button id="rb">この控えで上書きする</button><p id="rm" role="status"></p>
   <h2 style="margin-top:20px">使い方</h2><button id="gd">猫の話をもう一度聞く</button>
   <h2 style="margin-top:20px">最初からやり直す</h2><p class="sub">ポイントとごほうび、おうちの人の番号も消えます。</p><div id="rw" class="gap"><button id="rx">記録をすべて消す</button></div>
-  <p class="sub">収録${W.length}語。中学英語の教科書に出てくる単語をもとに選びました。意味と例文はAIが作成し、後から足した21語を除いて、別のAIが確認しました。学年の分け方は目安です。</p></div>`;
+  <p class="sub">収録${W.length}語。中学英語の教科書に出てくる単語をもとに選びました。意味と例文はAIが作成し、別のAIが確認しました。学年の分け方は目安です。</p></div>`;
   $('#n').onchange=e=>{S.cfg.n=+e.target.value;save();toast(`${LV[S.cfg.n][0]}モードに変えました`)};$('#fr').onchange=e=>{S.cfg.from=+e.target.value;save();toast('先に出す範囲を変えました')};$('#au').onchange=e=>{S.cfg.auto=e.target.checked;save()};
   if($('#ts'))$('#ts').onclick=()=>say('Hello. This is a test.');
   $('#bk').onclick=e=>copy(JSON.stringify({...S,mail:undefined,pin:undefined}),e.target);

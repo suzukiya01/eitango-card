@@ -1728,24 +1728,24 @@ select|動|3|選び出す|Please {} one answer.|答えを1つ選び出してく�
 essay|名|3|作文、小論文|I wrote an {} about peace.|平和について作文を書いた。|0
 role|名|3|役割、役|He played an important {}.|彼は重要な役割を果たした。|1
 release|動|3|発売する、公開する、放す|They will {} a new song.|彼らは新曲を発表する予定だ。|0
-though|接|2|〜だけれども、〜にもかかわらず|{} it was raining, we went out.|雨が降っていたけれども、私たちは出かけた。|6
+though|接|2|〜だけれども、（文の終わりで）でも|It was raining. We went out, {}.|雨が降っていた。でも、私たちは出かけた。|6
 hall|名|2|会館、ホール|The concert will be held in this {}.|コンサートはこのホールで開かれる。|6
 yen|名|1|円（日本のお金の単位）|This notebook is two hundred {}.|このノートは200円だ。|6
-junior|形|1|年下の、下級の|She teaches {} members how to play.|彼女は下級生の部員にやり方を教える。|6
+junior|形|1|下級の、後輩の、年下の|She teaches {} members how to play.|彼女は下級生の部員にやり方を教える。|6
 leaflet|名|3|ちらし、パンフレット|This {} shows the opening hours.|このちらしには開館時間がのっている。|7
 garden|名|1|庭、庭園|My grandmother grows roses in her {}.|祖母は庭でバラを育てている。|5
-elementary|形|1|初歩の、初等の|My brother is an {} school student.|弟は小学生だ。|5
+elementary|形|1|小学校の、初歩の|My brother is an {} school student.|弟は小学生だ。|5
 snack|名|2|軽い食事、おやつ|I had a {} before dinner.|私は夕食の前におやつを食べた。|4
-view|名|2|眺め、景色|The {} from the top was beautiful.|頂上からの眺めは美しかった。|3
+view|名|2|眺め、景色、見方|The {} from the top was beautiful.|頂上からの眺めは美しかった。|3
 gate|名|2|門、出入り口|Let's meet at the school {}.|校門で会おう。|3
-post|動|2|（インターネットに）投稿する、掲示する|Did you {} the picture on the website?|その写真をウェブサイトに投稿しましたか。|3
+post|動|2|（インターネットに）投稿する、掲示する、郵送する|Did you {} the picture on the website?|その写真をウェブサイトに投稿しましたか。|3
 powerful|形|2|力強い、強力な|The singer has a {} voice.|その歌手は力強い声をしている。|3
-perform|動|2|演じる、演奏する|Our band will {} at the festival.|私たちのバンドは祭りで演奏する予定だ。|3
+perform|動|2|演じる、演奏する、行う|The students will {} a dance on the stage.|生徒たちはステージでダンスを演じる。|3
 tournament|名|2|トーナメント、勝ち抜き戦|We won the first game of the {}.|私たちはトーナメントの初戦に勝った。|3
 hint|名|2|ヒント、手がかり|Please give me a {}.|ヒントをください。|3
-board|名|2|板、掲示板|The teacher put a map on the {}.|先生は掲示板に地図をはった。|3
+board|名|2|板、掲示板、黒板|The teacher put a map on the {}.|先生は掲示板に地図をはった。|3
 prize|名|2|賞、賞品|She won first {} in the speech contest.|彼女はスピーチコンテストで1等賞を取った。|3
-schedule|名|2|予定、予定表|I have to check my {} for next week.|来週の予定を確認しなければならない。|3
+schedule|名|2|予定表、日程、時間割|The game {} is on the wall.|試合の日程表が壁にはってある。|3
 tower|名|2|塔、タワー|You can see the whole city from the {}.|そのタワーから街全体が見える。|3
 percentage|名|3|割合、百分率|A large {} of students walk to school.|大きな割合の生徒が歩いて登校する。|3
 fee|名|3|料金、会費|The {} for the tour is ten dollars.|そのツアーの料金は10ドルだ。|3`;
