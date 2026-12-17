@@ -381,7 +381,7 @@ const look=t=>by[t]||lowM[t.toLowerCase()];
 const lemma=t=>{const s=t.toLowerCase(),c=[IRR[s]];for(const [a,b] of [[/'s$/,''],[/ies$/,'y'],[/es$/,''],[/s$/,''],[/ied$/,'y'],[/ed$/,''],[/ed$/,'e'],[/(.)\1ed$/,'$1'],[/ing$/,''],[/ing$/,'e'],[/(.)\1ing$/,'$1'],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/er$/,'e'],[/est$/,''],[/est$/,'e'],[/(.)\1er$/,'$1'],[/(.)\1est$/,'$1']])if(a.test(s))c.push(s.replace(a,b));
   for(const w of c)if(w&&w.length>1&&lowM[w])return lowM[w]};
 // 英語に続く日本語を意味として取り出す。（動）などの品詞記号と番号は外す
-const jaOf=(s,ph)=>{s=s.replace(/[(\[【〔《<][動名形副前接代間助冠熟][^)\]】〕》>]{0,2}[)\]】〕》>]/g,' ').replace(/^[\s\d.,:;=|\-–—→・、。…/*\]]+|[\s\d.,:;=|\-–—→・、。…/*\[(]+$/g,'').replace(/^[動名形副前接代助]\s+/,'');
+const jaOf=(s,ph)=>{s=s.replace(/[(\[【〔《<][動名形副前接代間助冠熟][^)\]】〕》>]{0,2}[)\]】〕》>]/g,' ').replace(/^[\s\d.,:;=|_\-–—→・、。…/*\]]+|[\s\d.,:;=|_\-–—→・、。…/*\[(]+$/g,'').replace(/^[動名形副前接代助]\s+/,'');
   if(ph)s=s.replace(/([^\x00-\x7F])\s+(?=[^\x00-\x7F])/g,'$1');
   s=clean(s.replace(/\(/g,'（').replace(/\)/g,'）').replace(/~/g,'〜'));return /[ぁ-んァ-ヶ一-龠々]/.test(s)&&s.length<=30?s:''};
 function parse(text,ph){
@@ -410,7 +410,7 @@ const res=o=>{const b=by[o.w],j=clean(o.j);if(!j)return b;if(!b)return {w:clean(
 const addTo=l=>{const m=new Map(S.tl.map(o=>[o.w,o]));let n=0;for(const o of l){const p=m.get(o.w);if(!p){m.set(o.w,o);n++}else if(o.j)p.j=o.j}S.tl=[...m.values()];save();return n};
 // 写真の文字認識。端末の中で動き、写真は外へ送らない
 let ocrLib;const loadOcr=()=>ocrLib??=new Promise((ok,ng)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';s.integrity='sha384-GJqSu7vueQ9qN0E9yLPb3Wtpd7OrgK8KmYzC8T1IysG1bcvxvIO4qtYR/D3A991F';s.crossOrigin='anonymous';s.onload=ok;s.onerror=()=>{ocrLib=null;ng(Error('load'))};document.head.append(s)});
-const toCanvas=async f=>{const u=URL.createObjectURL(f);try{const i=new Image();i.src=u;await i.decode();const m=Math.max(i.naturalWidth,i.naturalHeight),k=m>2200?2200/m:m<1100?2:1,c=document.createElement('canvas');c.width=i.naturalWidth*k;c.height=i.naturalHeight*k;const g=c.getContext('2d',{willReadFrequently:true});g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(i,0,0,c.width,c.height);
+const toCanvas=async f=>{const u=URL.createObjectURL(f);try{const i=new Image();await new Promise((ok,ng)=>{i.onload=ok;i.onerror=ng;i.src=u});const m=Math.max(i.naturalWidth,i.naturalHeight),k=m>2200?2200/m:m<1100?2:1,c=document.createElement('canvas');c.width=i.naturalWidth*k;c.height=i.naturalHeight*k;const g=c.getContext('2d',{willReadFrequently:true});g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(i,0,0,c.width,c.height);
   const d=g.getImageData(0,0,c.width,c.height),a=d.data;let s=0;for(let p=0;p<a.length;p+=4)s+=a[p]=a[p+1]=a[p+2]=a[p]*.3+a[p+1]*.59+a[p+2]*.11;if(s/(a.length/4)<110)for(let p=0;p<a.length;p+=4)a[p]=a[p+1]=a[p+2]=255-a[p];g.putImageData(d,0,0);return c}finally{URL.revokeObjectURL(u)}};
 async function readPhotos(fs,prog){
   prog('読み取りの準備中（初回は約5MBを読み込みます）',5);await loadOcr();
